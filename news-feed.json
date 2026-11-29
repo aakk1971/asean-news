@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T02:41:46.380012+00:00",
-  "lastSuccessfulAt": "2026-11-29T02:41:46.380012+00:00",
+  "checkedAt": "2026-11-29T11:05:14.917672+00:00",
+  "lastSuccessfulAt": "2026-11-29T11:05:14.917672+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "462b96df24036a20",
+      "title": "Amran puts farmer ahead of politics amid speculation about VP prospect",
+      "url": "https://en.antaranews.com/news/446199/amran-puts-farmer-ahead-of-politics-amid-speculation-about-vp-prospect",
+      "publishedAt": "2026-11-29T08:55:18+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-11-29T11:05:14.917672+00:00"
+    },
+    {
+      "id": "6ecedbdd7f4e0aaa",
+      "title": "Jakarta explores MRT development cooperation with Australian firm",
+      "url": "https://en.antaranews.com/news/446147/jakarta-explores-mrt-development-cooperation-with-australian-firm",
+      "publishedAt": "2026-11-29T06:58:20+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-11-29T11:05:14.917672+00:00"
+    },
+    {
+      "id": "ad2674d734f29cfc",
+      "title": "Minister says 4.5 mln tons of rice stock secures self-sufficiency",
+      "url": "https://en.antaranews.com/news/446143/minister-says-45-mln-tons-of-rice-stock-secures-self-sufficiency",
+      "publishedAt": "2026-11-29T05:54:14+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-11-29T11:05:14.917672+00:00"
+    },
     {
       "id": "6e83cf814b1a90e3",
       "title": "Charting clean energy partnership opportunities for Indonesia, S Korea",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
-    },
-    {
-      "id": "efcd2e6c5ec5481d",
-      "title": "Indonesia encourages AI adoption to boost creative businesses, MSMEs",
-      "url": "https://en.antaranews.com/news/445863/indonesia-encourages-ai-adoption-to-boost-creative-businesses-msmes",
-      "publishedAt": "2026-11-27T10:34:07+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
-    },
-    {
-      "id": "4f0374bf8dfc5c4d",
-      "title": "Kadin hails strong trade, investment ties between Indonesia-Malaysia",
-      "url": "https://en.antaranews.com/news/445859/kadin-hails-strong-trade-investment-ties-between-indonesia-malaysia",
-      "publishedAt": "2026-11-27T10:26:53+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
-    },
-    {
-      "id": "28442d975514e2a5",
-      "title": "West Nusa Tenggara widens tourism promotion to Middle East, Australia",
-      "url": "https://en.antaranews.com/news/445851/west-nusa-tenggara-widens-tourism-promotion-to-middle-east-australia",
-      "publishedAt": "2026-11-27T10:04:56+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-11-29T02:41:46.380012+00:00",
+      "checkedAt": "2026-11-29T11:05:14.917672+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-11-29T02:41:46.380012+00:00",
+      "checkedAt": "2026-11-29T11:05:14.917672+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
