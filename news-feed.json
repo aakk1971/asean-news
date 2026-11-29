@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-29T11:05:14.917672+00:00",
-  "lastSuccessfulAt": "2026-11-29T11:05:14.917672+00:00",
+  "checkedAt": "2026-11-29T19:12:47.602668+00:00",
+  "lastSuccessfulAt": "2026-11-29T19:12:47.602668+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "e9726f946fd713b5",
+      "title": "Ministry prepares financing, licensing aid for village cooperatives",
+      "url": "https://en.antaranews.com/news/446243/ministry-prepares-financing-licensing-aid-for-village-cooperatives",
+      "publishedAt": "2026-11-29T13:06:07+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-11-29T19:12:47.602668+00:00"
+    },
+    {
+      "id": "50109acedddb98c1",
+      "title": "Indonesia boosts specialty rice production to curb imports",
+      "url": "https://en.antaranews.com/news/446235/indonesia-boosts-specialty-rice-production-to-curb-imports",
+      "publishedAt": "2026-11-29T12:44:10+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-11-29T19:12:47.602668+00:00"
+    },
+    {
+      "id": "b29f74992c8fb10b",
+      "title": "Food Minister highlights growth in Lampung's tourism, agriculture",
+      "url": "https://en.antaranews.com/news/446231/food-minister-highlights-growth-in-lampungs-tourism-agriculture",
+      "publishedAt": "2026-11-29T12:29:25+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-11-29T19:12:47.602668+00:00"
+    },
     {
       "id": "462b96df24036a20",
       "title": "Amran puts farmer ahead of politics amid speculation about VP prospect",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
-    },
-    {
-      "id": "65426647ed5c5492",
-      "title": "Indonesia steps up partnership diversification for economic resilience",
-      "url": "https://en.antaranews.com/news/445903/indonesia-steps-up-partnership-diversification-for-economic-resilience",
-      "publishedAt": "2026-11-27T13:20:25+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
-    },
-    {
-      "id": "b3444795d60b73e5",
-      "title": "Indonesia eyes marine resources to achieve 8 percent growth by 2029",
-      "url": "https://en.antaranews.com/news/445899/indonesia-eyes-marine-resources-to-achieve-8-percent-growth-by-2029",
-      "publishedAt": "2026-11-27T12:58:27+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
-    },
-    {
-      "id": "be04ae1a556aa4a9",
-      "title": "Indonesia seeks IEA support bolstering energy resilience",
-      "url": "https://en.antaranews.com/news/445895/indonesia-seeks-iea-support-bolstering-energy-resilience",
-      "publishedAt": "2026-11-27T12:36:28+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-27T15:20:32.788989+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-11-29T11:05:14.917672+00:00",
+      "checkedAt": "2026-11-29T19:12:47.602668+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-11-29T11:05:14.917672+00:00",
+      "checkedAt": "2026-11-29T19:12:47.602668+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
