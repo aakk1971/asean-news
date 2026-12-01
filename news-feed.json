@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T23:39:48.247763+00:00",
-  "lastSuccessfulAt": "2026-11-30T23:39:48.247763+00:00",
+  "checkedAt": "2026-12-01T12:23:12.279609+00:00",
+  "lastSuccessfulAt": "2026-12-01T12:23:12.279609+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "1a6101aadf042876",
+      "title": "Indonesia, US discuss US$2 billion energy, communications partnership",
+      "url": "https://en.antaranews.com/news/446635/indonesia-us-discuss-us2-billion-energy-communications-partnership",
+      "publishedAt": "2026-12-01T11:06:25+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-01T12:23:12.279609+00:00"
+    },
+    {
+      "id": "6b84dd1257ce9f74",
+      "title": "Indonesia, India eye FTA conclusion by 2027",
+      "url": "https://en.antaranews.com/news/446623/indonesia-india-eye-fta-conclusion-by-2027",
+      "publishedAt": "2026-12-01T10:34:34+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-01T12:23:12.279609+00:00"
+    },
+    {
+      "id": "511f5e62c0e98f5c",
+      "title": "Five commodities drive Indonesia's non-oil and gas trade surplus",
+      "url": "https://en.antaranews.com/news/446611/five-commodities-drive-indonesias-non-oil-and-gas-trade-surplus",
+      "publishedAt": "2026-12-01T09:32:00+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-01T12:23:12.279609+00:00"
+    },
+    {
+      "id": "b5a41b7407c0f11d",
+      "title": "Minister assures Indonesia-EU trade will hit US$50 bln in 5 years",
+      "url": "https://en.antaranews.com/news/446551/minister-assures-indonesia-eu-trade-will-hit-us50-bln-in-5-years",
+      "publishedAt": "2026-12-01T05:31:51+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-01T12:23:12.279609+00:00"
+    },
     {
       "id": "e23676d08e21ef75",
       "title": "Investment signals shift in Indonesia's economic growth model: Govt",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-11-28T21:43:56.355993+00:00"
-    },
-    {
-      "id": "8fb1c796f7bd36ac",
-      "title": "Prabowo's support boosts Indonesia's capital market reforms: Authority",
-      "url": "https://en.antaranews.com/news/446123/prabowos-support-boosts-indonesias-capital-market-reforms-authority",
-      "publishedAt": "2026-11-28T15:45:32+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-28T21:43:56.355993+00:00"
-    },
-    {
-      "id": "378e0107a2f5ed67",
-      "title": "US tariffs accelerate Indonesia-EU trade deal, Airlangga says",
-      "url": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
-      "publishedAt": "2026-11-28T14:07:01+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-28T21:43:56.355993+00:00"
-    },
-    {
-      "id": "6ab9c349b8e7f528",
-      "title": "RI seeks stronger role in global auto supply chains",
-      "url": "https://en.antaranews.com/news/446111/ri-seeks-stronger-role-in-global-auto-supply-chains",
-      "publishedAt": "2026-11-28T13:35:11+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-28T14:06:39.344423+00:00"
-    },
-    {
-      "id": "b2964d3d855c0ead",
-      "title": "Indonesia, Norway seek to boost trade under IE-CEPA",
-      "url": "https://en.antaranews.com/news/446095/indonesia-norway-seek-to-boost-trade-under-ie-cepa",
-      "publishedAt": "2026-11-28T13:04:55+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-11-28T14:06:39.344423+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-11-30T23:39:48.247763+00:00",
+      "checkedAt": "2026-12-01T12:23:12.279609+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-11-30T23:39:48.247763+00:00",
+      "checkedAt": "2026-12-01T12:23:12.279609+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
