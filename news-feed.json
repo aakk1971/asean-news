@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T00:08:58.154634+00:00",
-  "lastSuccessfulAt": "2026-12-05T00:08:58.154634+00:00",
+  "checkedAt": "2026-12-05T08:05:29.848678+00:00",
+  "lastSuccessfulAt": "2026-12-05T08:05:29.848678+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "230fe15fb742873e",
+      "title": "Ministry affirms commitment to power ecosystem reliability",
+      "url": "https://en.antaranews.com/news/447599/ministry-affirms-commitment-to-power-ecosystem-reliability",
+      "publishedAt": "2026-12-05T05:20:43+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T08:05:29.848678+00:00"
+    },
+    {
+      "id": "d05e8a62f458d12d",
+      "title": "Gov't directs cooperatives, fishing villages to boost coastal economy",
+      "url": "https://en.antaranews.com/news/447595/govt-directs-cooperatives-fishing-villages-to-boost-coastal-economy",
+      "publishedAt": "2026-12-05T03:39:01+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T08:05:29.848678+00:00"
+    },
+    {
+      "id": "4a7290f2153619ed",
+      "title": "Bali welcomes direct Selangor flight as Malaysian arrivals hit 1 mln",
+      "url": "https://en.antaranews.com/news/447591/bali-welcomes-direct-selangor-flight-as-malaysian-arrivals-hit-1-mln",
+      "publishedAt": "2026-12-05T03:29:23+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T08:05:29.848678+00:00"
+    },
     {
       "id": "ec8a9ed557f5ce7c",
       "title": "Indonesia boosts MSME support to tap Canada market under ICA-CEPA",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-04T08:23:18.990852+00:00"
-    },
-    {
-      "id": "f4569ebbb072c294",
-      "title": "JICT upgrades electric equipment to modernize Tanjung Priok Port",
-      "url": "https://en.antaranews.com/news/447271/jict-upgrades-electric-equipment-to-modernize-tanjung-priok-port",
-      "publishedAt": "2026-12-03T14:10:40+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T08:23:18.990852+00:00"
-    },
-    {
-      "id": "d12fc34bd9e05082",
-      "title": "Blue food circular economy a new industry growth driver: Bappenas",
-      "url": "https://en.antaranews.com/news/447223/blue-food-circular-economy-a-new-industry-growth-driver-bappenas",
-      "publishedAt": "2026-12-03T12:31:25+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-03T13:36:17.839401+00:00"
-    },
-    {
-      "id": "4789647c86a1e781",
-      "title": "Indonesia regulator bars IDX from listing on foreign stock exchanges",
-      "url": "https://en.antaranews.com/news/447187/indonesia-regulator-bars-idx-from-listing-on-foreign-stock-exchanges",
-      "publishedAt": "2026-12-03T11:20:18+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-03T13:36:17.839401+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-05T00:08:58.154634+00:00",
+      "checkedAt": "2026-12-05T08:05:29.848678+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-05T00:08:58.154634+00:00",
+      "checkedAt": "2026-12-05T08:05:29.848678+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
