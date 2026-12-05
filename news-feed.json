@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T08:05:29.848678+00:00",
-  "lastSuccessfulAt": "2026-12-05T08:05:29.848678+00:00",
+  "checkedAt": "2026-12-05T17:09:02.900196+00:00",
+  "lastSuccessfulAt": "2026-12-05T17:09:02.900196+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "56cdaa515ad008b1",
+      "title": "Indonesia calls for stronger oversight of food distributors",
+      "url": "https://en.antaranews.com/news/447775/indonesia-calls-for-stronger-oversight-of-food-distributors",
+      "publishedAt": "2026-12-05T16:15:20+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
+    },
+    {
+      "id": "50e9bc67b51c4b42",
+      "title": "Ministry encourages mosque-based cooperatives for Islamic economy",
+      "url": "https://en.antaranews.com/news/447731/ministry-encourages-mosque-based-cooperatives-for-islamic-economy",
+      "publishedAt": "2026-12-05T12:36:27+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
+    },
+    {
+      "id": "7f5ef52a7e1b0bf3",
+      "title": "Jakarta to develop Pasar Baru into 24-hour economic hub",
+      "url": "https://en.antaranews.com/news/447715/jakarta-to-develop-pasar-baru-into-24-hour-economic-hub",
+      "publishedAt": "2026-12-05T09:59:04+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
+    },
+    {
+      "id": "2c9b1d6854a8cff7",
+      "title": "Gentengisasi program delivers 2.4 million tiles to three provinces",
+      "url": "https://en.antaranews.com/news/447679/gentengisasi-program-delivers-24-million-tiles-to-three-provinces",
+      "publishedAt": "2026-12-05T08:15:51+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
+    },
     {
       "id": "230fe15fb742873e",
       "title": "Ministry affirms commitment to power ecosystem reliability",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-04T08:23:18.990852+00:00"
-    },
-    {
-      "id": "362dd85c98163d1a",
-      "title": "Danantara, Stonepeak partner to explore infrastructure investments",
-      "url": "https://en.antaranews.com/news/447319/danantara-stonepeak-partner-to-explore-infrastructure-investments",
-      "publishedAt": "2026-12-04T03:02:35+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T08:23:18.990852+00:00"
-    },
-    {
-      "id": "78eedf111d71e8ed",
-      "title": "Italy seeks closer coffee research, tech ties with Indonesia",
-      "url": "https://en.antaranews.com/news/447299/italy-seeks-closer-coffee-research-tech-ties-with-indonesia",
-      "publishedAt": "2026-12-03T16:09:42+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T08:23:18.990852+00:00"
-    },
-    {
-      "id": "c1ec839da8563922",
-      "title": "Saudi minister seeks Indonesian investment in tourism sector",
-      "url": "https://en.antaranews.com/news/447287/saudi-minister-seeks-indonesian-investment-in-tourism-sector",
-      "publishedAt": "2026-12-03T15:07:00+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "0c02944cc42b7b8a",
-      "title": "Morotai ships first 13.23 tons of frozen tuna loins to Vietnam",
-      "url": "https://en.antaranews.com/news/447275/morotai-ships-first-1323-tons-of-frozen-tuna-loins-to-vietnam",
-      "publishedAt": "2026-12-03T14:39:17+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T08:23:18.990852+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-05T08:05:29.848678+00:00",
+      "checkedAt": "2026-12-05T17:09:02.900196+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-05T08:05:29.848678+00:00",
+      "checkedAt": "2026-12-05T17:09:02.900196+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
