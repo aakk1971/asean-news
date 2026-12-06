@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T13:25:03.831113+00:00",
-  "lastSuccessfulAt": "2026-12-06T13:25:03.831113+00:00",
+  "checkedAt": "2026-12-06T21:28:21.343074+00:00",
+  "lastSuccessfulAt": "2026-12-06T21:28:21.343074+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "c2e67631c89f2032",
+      "title": "Prabowo, global cruise tycoon discuss Indonesia marine tourism",
+      "url": "https://en.antaranews.com/news/447943/prabowo-global-cruise-tycoon-discuss-indonesia-marine-tourism",
+      "publishedAt": "2026-12-06T14:50:41+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-06T21:28:21.343074+00:00"
+    },
+    {
+      "id": "c6aabb9a123f7c4f",
+      "title": "Indonesia coordinates cost-sharing for holiday airfare cuts",
+      "url": "https://en.antaranews.com/news/447935/indonesia-coordinates-cost-sharing-for-holiday-airfare-cuts",
+      "publishedAt": "2026-12-06T14:39:28+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-06T21:28:21.343074+00:00"
+    },
     {
       "id": "5959560812ac8ebe",
       "title": "Indonesia tightens tourism safety ahead of year-end holiday season",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "640107d752358409",
-      "title": "Indonesia eyes Rp40 trillion in 2026 online shopping day sales",
-      "url": "https://en.antaranews.com/news/447463/indonesia-eyes-rp40-trillion-in-2026-online-shopping-day-sales",
-      "publishedAt": "2026-12-04T10:59:36+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "9d47722629e5cf30",
-      "title": "Indonesia, CPOPC to counter palm oil smear via science",
-      "url": "https://en.antaranews.com/news/447455/indonesia-cpopc-to-counter-palm-oil-smear-via-science",
-      "publishedAt": "2026-12-04T10:27:15+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-06T13:25:03.831113+00:00",
+      "checkedAt": "2026-12-06T21:28:21.343074+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-06T13:25:03.831113+00:00",
+      "checkedAt": "2026-12-06T21:28:21.343074+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
