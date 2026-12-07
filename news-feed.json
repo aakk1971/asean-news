@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T21:28:21.343074+00:00",
-  "lastSuccessfulAt": "2026-12-06T21:28:21.343074+00:00",
+  "checkedAt": "2026-12-07T02:51:36.016226+00:00",
+  "lastSuccessfulAt": "2026-12-07T02:51:36.016226+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "bcfe1f7da5a42e45",
+      "title": "Indonesia seeks private partners to develop ports",
+      "url": "https://en.antaranews.com/news/447971/indonesia-seeks-private-partners-to-develop-ports",
+      "publishedAt": "2026-12-06T23:39:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
+    },
+    {
+      "id": "3ece2cfec09944ae",
+      "title": "Industropolis Run boosts Batang's sports tourism ambitions",
+      "url": "https://en.antaranews.com/news/447967/industropolis-run-boosts-batangs-sports-tourism-ambitions",
+      "publishedAt": "2026-12-06T23:23:32+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
+    },
+    {
+      "id": "c7cbba65e561ba83",
+      "title": "Bobibos, Indonesian RON 98 biofuel, debuts in Timor-Leste",
+      "url": "https://en.antaranews.com/news/447963/bobibos-indonesian-ron-98-biofuel-debuts-in-timor-leste",
+      "publishedAt": "2026-12-06T23:16:05+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
+    },
+    {
+      "id": "322980e54fb9e022",
+      "title": "Palu plans garlic farming to strengthen food security",
+      "url": "https://en.antaranews.com/news/447959/palu-plans-garlic-farming-to-strengthen-food-security",
+      "publishedAt": "2026-12-06T23:11:54+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
+    },
     {
       "id": "c2e67631c89f2032",
       "title": "Prabowo, global cruise tycoon discuss Indonesia marine tourism",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "f8db8a4115858ee3",
-      "title": "Indonesian Tourism Ministry expands support for local MSMEs",
-      "url": "https://en.antaranews.com/news/447511/indonesian-tourism-ministry-expands-support-for-local-msmes",
-      "publishedAt": "2026-12-04T11:58:16+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "9653ffa7ba914a40",
-      "title": "Indonesia seeks to expand Saudi investment beyond oil and gas",
-      "url": "https://en.antaranews.com/news/447503/indonesia-seeks-to-expand-saudi-investment-beyond-oil-and-gas",
-      "publishedAt": "2026-12-04T11:53:52+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "dc7cceefe2afe9f9",
-      "title": "Indonesia plans soybean import arrangement for stable prices",
-      "url": "https://en.antaranews.com/news/447483/indonesia-plans-soybean-import-arrangement-for-stable-prices",
-      "publishedAt": "2026-12-04T11:21:36+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
-    },
-    {
-      "id": "ced363b26db5d2fb",
-      "title": "Indonesia prioritizes downstreaming to reduce imports, boost exports",
-      "url": "https://en.antaranews.com/news/447467/indonesia-prioritizes-downstreaming-to-reduce-imports-boost-exports",
-      "publishedAt": "2026-12-04T11:01:47+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-04T17:23:35.905465+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-06T21:28:21.343074+00:00",
+      "checkedAt": "2026-12-07T02:51:36.016226+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-06T21:28:21.343074+00:00",
+      "checkedAt": "2026-12-07T02:51:36.016226+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
