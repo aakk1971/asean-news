@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T12:31:36.611569+00:00",
-  "lastSuccessfulAt": "2026-12-07T12:31:36.611569+00:00",
+  "checkedAt": "2026-12-08T02:32:37.073034+00:00",
+  "lastSuccessfulAt": "2026-12-08T02:32:37.073034+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "60d4b7a55ecfd21b",
+      "title": "Indonesia urges farmers to become export-oriented entrepreneurs",
+      "url": "https://en.antaranews.com/news/448239/indonesia-urges-farmers-to-become-export-oriented-entrepreneurs",
+      "publishedAt": "2026-12-07T17:31:51+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T02:32:37.073034+00:00"
+    },
+    {
+      "id": "bab77709f8a3ea62",
+      "title": "Indonesia pushes greater financing access for people with disabilities",
+      "url": "https://en.antaranews.com/news/448223/indonesia-pushes-greater-financing-access-for-people-with-disabilities",
+      "publishedAt": "2026-12-07T15:47:30+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T02:32:37.073034+00:00"
+    },
+    {
+      "id": "5c98c1139ff6d968",
+      "title": "BI deepens global ties to shield economy from geopolitical shifts",
+      "url": "https://en.antaranews.com/news/448211/bi-deepens-global-ties-to-shield-economy-from-geopolitical-shifts",
+      "publishedAt": "2026-12-07T14:27:01+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T02:32:37.073034+00:00"
+    },
     {
       "id": "97986bd3ea1b58e7",
       "title": "Natuna subsidized fertilizer reaches farmers on outer islands",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
-    },
-    {
-      "id": "50e9bc67b51c4b42",
-      "title": "Ministry encourages mosque-based cooperatives for Islamic economy",
-      "url": "https://en.antaranews.com/news/447731/ministry-encourages-mosque-based-cooperatives-for-islamic-economy",
-      "publishedAt": "2026-12-05T12:36:27+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
-    },
-    {
-      "id": "7f5ef52a7e1b0bf3",
-      "title": "Jakarta to develop Pasar Baru into 24-hour economic hub",
-      "url": "https://en.antaranews.com/news/447715/jakarta-to-develop-pasar-baru-into-24-hour-economic-hub",
-      "publishedAt": "2026-12-05T09:59:04+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
-    },
-    {
-      "id": "2c9b1d6854a8cff7",
-      "title": "Gentengisasi program delivers 2.4 million tiles to three provinces",
-      "url": "https://en.antaranews.com/news/447679/gentengisasi-program-delivers-24-million-tiles-to-three-provinces",
-      "publishedAt": "2026-12-05T08:15:51+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-07T12:31:36.611569+00:00",
+      "checkedAt": "2026-12-08T02:32:37.073034+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-07T12:31:36.611569+00:00",
+      "checkedAt": "2026-12-08T02:32:37.073034+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
