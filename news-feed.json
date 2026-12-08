@@ -1,9 +1,81 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T02:32:37.073034+00:00",
-  "lastSuccessfulAt": "2026-12-08T02:32:37.073034+00:00",
+  "checkedAt": "2026-12-08T13:40:00.395910+00:00",
+  "lastSuccessfulAt": "2026-12-08T13:40:00.395910+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "d861e7035295b542",
+      "title": "Pertamina eyes greater ownership of Indonesia's Cepu oil block",
+      "url": "https://en.antaranews.com/news/448455/pertamina-eyes-greater-ownership-of-indonesias-cepu-oil-block",
+      "publishedAt": "2026-12-08T09:29:03+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T13:40:00.395910+00:00"
+    },
+    {
+      "id": "b4535d2960c3d6f0",
+      "title": "Indonesia forms task force to monitor soybean prices, supply",
+      "url": "https://en.antaranews.com/news/448407/indonesia-forms-task-force-to-monitor-soybean-prices-supply",
+      "publishedAt": "2026-12-08T08:42:06+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T13:40:00.395910+00:00"
+    },
+    {
+      "id": "d9dc81f8f73e986c",
+      "title": "RI offers 30% toll discounts on 27 sections for year-end holidays",
+      "url": "https://en.antaranews.com/news/448387/ri-offers-30-toll-discounts-on-27-sections-for-year-end-holidays",
+      "publishedAt": "2026-12-08T08:11:34+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T13:40:00.395910+00:00"
+    },
+    {
+      "id": "47054e51c04a0a44",
+      "title": "Indonesian students urged to build five core skills before graduating",
+      "url": "https://en.antaranews.com/news/448327/indonesian-students-urged-to-build-five-core-skills-before-graduating",
+      "publishedAt": "2026-12-08T06:25:23+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T13:40:00.395910+00:00"
+    },
+    {
+      "id": "05c04665f5c933f0",
+      "title": "Indonesia, Uruguay launch comprehensive trade pact talks",
+      "url": "https://en.antaranews.com/news/448295/indonesia-uruguay-launch-comprehensive-trade-pact-talks",
+      "publishedAt": "2026-12-08T05:16:30+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T13:40:00.395910+00:00"
+    },
+    {
+      "id": "3ba0c509b4750f10",
+      "title": "Indonesia trains fishers on navigation to curb border violations",
+      "url": "https://en.antaranews.com/news/448247/indonesia-trains-fishers-on-navigation-to-curb-border-violations",
+      "publishedAt": "2026-12-08T03:09:13+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-08T13:40:00.395910+00:00"
+    },
     {
       "id": "60d4b7a55ecfd21b",
       "title": "Indonesia urges farmers to become export-oriented entrepreneurs",
@@ -291,78 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "d73ecafb07a5d3a6",
-      "title": "Puan urges action to curb Indonesia's rising soybean prices",
-      "url": "https://en.antaranews.com/news/447867/puan-urges-action-to-curb-indonesias-rising-soybean-prices",
-      "publishedAt": "2026-12-06T09:32:02+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "c967eb9bffe563d6",
-      "title": "Indonesia strengthens chip ecosystem following OECD recommendations",
-      "url": "https://en.antaranews.com/news/447863/indonesia-strengthens-chip-ecosystem-following-oecd-recommendations",
-      "publishedAt": "2026-12-06T09:14:41+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "d71fc0a3dc75b7c1",
-      "title": "Bapanas urges importers not to hoard soybeans amid rising prices",
-      "url": "https://en.antaranews.com/news/447847/bapanas-urges-importers-not-to-hoard-soybeans-amid-rising-prices",
-      "publishedAt": "2026-12-06T08:43:05+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "c19ff04dcdc2be96",
-      "title": "Transportation Ministry intensifies bus safety checks for holidays",
-      "url": "https://en.antaranews.com/news/447835/transportation-ministry-intensifies-bus-safety-checks-for-holidays",
-      "publishedAt": "2026-12-06T08:12:32+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "2b60abb8fb763a96",
-      "title": "Indonesia expands creative industry's market to Asia at ATF 2026",
-      "url": "https://en.antaranews.com/news/447807/indonesia-expands-creative-industrys-market-to-asia-at-atf-2026",
-      "publishedAt": "2026-12-06T06:23:17+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "56cdaa515ad008b1",
-      "title": "Indonesia calls for stronger oversight of food distributors",
-      "url": "https://en.antaranews.com/news/447775/indonesia-calls-for-stronger-oversight-of-food-distributors",
-      "publishedAt": "2026-12-05T16:15:20+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-05T17:09:02.900196+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-08T02:32:37.073034+00:00",
+      "checkedAt": "2026-12-08T13:40:00.395910+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-08T02:32:37.073034+00:00",
+      "checkedAt": "2026-12-08T13:40:00.395910+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
