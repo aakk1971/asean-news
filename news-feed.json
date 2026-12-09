@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T00:23:04.358807+00:00",
-  "lastSuccessfulAt": "2026-12-09T00:23:04.358807+00:00",
+  "checkedAt": "2026-12-09T11:56:34.361247+00:00",
+  "lastSuccessfulAt": "2026-12-09T11:56:34.361247+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "5e11eba33647c711",
+      "title": "RI to ratify IEU-CEPA via presidential regulation by end of 2026",
+      "url": "https://en.antaranews.com/news/448783/ri-to-ratify-ieu-cepa-via-presidential-regulation-by-end-of-2026",
+      "publishedAt": "2026-12-09T09:28:10+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T11:56:34.361247+00:00"
+    },
+    {
+      "id": "2b5409a73681f203",
+      "title": "Indonesia secures US$285 billion investment commitments in three weeks",
+      "url": "https://en.antaranews.com/news/448767/indonesia-secures-us285-billion-investment-commitments-in-three-weeks",
+      "publishedAt": "2026-12-09T08:49:34+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T11:56:34.361247+00:00"
+    },
+    {
+      "id": "491e9eeecf976f74",
+      "title": "Indonesia needs up to US$700 billion for industrialization: Prabowo",
+      "url": "https://en.antaranews.com/news/448739/indonesia-needs-up-to-us700-billion-for-industrialization-prabowo",
+      "publishedAt": "2026-12-09T07:51:18+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T11:56:34.361247+00:00"
+    },
+    {
+      "id": "e4abc57b4b48dcad",
+      "title": "Green MSME roadmap to drive sustainable business: Bappenas",
+      "url": "https://en.antaranews.com/news/448675/green-msme-roadmap-to-drive-sustainable-business-bappenas",
+      "publishedAt": "2026-12-09T05:04:37+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T11:56:34.361247+00:00"
+    },
     {
       "id": "344f0b1e3c803cfe",
       "title": "Indonesia eyes US reciprocal tariff deal by December or January",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
-    },
-    {
-      "id": "322980e54fb9e022",
-      "title": "Palu plans garlic farming to strengthen food security",
-      "url": "https://en.antaranews.com/news/447959/palu-plans-garlic-farming-to-strengthen-food-security",
-      "publishedAt": "2026-12-06T23:11:54+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
-    },
-    {
-      "id": "c2e67631c89f2032",
-      "title": "Prabowo, global cruise tycoon discuss Indonesia marine tourism",
-      "url": "https://en.antaranews.com/news/447943/prabowo-global-cruise-tycoon-discuss-indonesia-marine-tourism",
-      "publishedAt": "2026-12-06T14:50:41+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T21:28:21.343074+00:00"
-    },
-    {
-      "id": "c6aabb9a123f7c4f",
-      "title": "Indonesia coordinates cost-sharing for holiday airfare cuts",
-      "url": "https://en.antaranews.com/news/447935/indonesia-coordinates-cost-sharing-for-holiday-airfare-cuts",
-      "publishedAt": "2026-12-06T14:39:28+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T21:28:21.343074+00:00"
-    },
-    {
-      "id": "5959560812ac8ebe",
-      "title": "Indonesia tightens tourism safety ahead of year-end holiday season",
-      "url": "https://en.antaranews.com/news/447923/indonesia-tightens-tourism-safety-ahead-of-year-end-holiday-season",
-      "publishedAt": "2026-12-06T13:05:45+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-09T00:23:04.358807+00:00",
+      "checkedAt": "2026-12-09T11:56:34.361247+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-09T00:23:04.358807+00:00",
+      "checkedAt": "2026-12-09T11:56:34.361247+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
