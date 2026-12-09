@@ -1,9 +1,69 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-08T13:40:00.395910+00:00",
-  "lastSuccessfulAt": "2026-12-08T13:40:00.395910+00:00",
+  "checkedAt": "2026-12-09T00:23:04.358807+00:00",
+  "lastSuccessfulAt": "2026-12-09T00:23:04.358807+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "344f0b1e3c803cfe",
+      "title": "Indonesia eyes US reciprocal tariff deal by December or January",
+      "url": "https://en.antaranews.com/news/448599/indonesia-eyes-us-reciprocal-tariff-deal-by-december-or-january",
+      "publishedAt": "2026-12-09T00:02:04+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
+    },
+    {
+      "id": "e042b65ad26f2dd0",
+      "title": "Transmigration areas host over 40% of Indonesia's food hubs: Minister",
+      "url": "https://en.antaranews.com/news/448583/transmigration-areas-host-over-40-of-indonesias-food-hubs-minister",
+      "publishedAt": "2026-12-08T23:24:42+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
+    },
+    {
+      "id": "4ca763265e452e3b",
+      "title": "Govt readies over 51,000 free homecoming seats for year-end holiday",
+      "url": "https://en.antaranews.com/news/448575/govt-readies-over-51000-free-homecoming-seats-for-year-end-holiday",
+      "publishedAt": "2026-12-08T15:56:09+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
+    },
+    {
+      "id": "809e07fdf8a92b76",
+      "title": "Indonesia's coffee exports provide job for 1.84 mln workers: Ministry",
+      "url": "https://en.antaranews.com/news/448555/indonesias-coffee-exports-provide-job-for-184-mln-workers-ministry",
+      "publishedAt": "2026-12-08T14:37:27+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
+    },
+    {
+      "id": "cc4d6e0b67a31637",
+      "title": "Gov't restricts three-axle vehicles during Christmas, New Year period",
+      "url": "https://en.antaranews.com/news/448539/govt-restricts-three-axle-vehicles-during-christmas-new-year-period",
+      "publishedAt": "2026-12-08T13:57:02+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
+    },
     {
       "id": "d861e7035295b542",
       "title": "Pertamina eyes greater ownership of Indonesia's Cepu oil block",
@@ -303,66 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "db6129c8b2f40046",
-      "title": "Central Java, Yogyakarta tipped for year-end travel surge",
-      "url": "https://en.antaranews.com/news/447915/central-java-yogyakarta-tipped-for-year-end-travel-surge",
-      "publishedAt": "2026-12-06T12:20:55+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "ca653d0e420ce823",
-      "title": "Bulak Ngijon, Progo River boost western Sleman's tourism",
-      "url": "https://en.antaranews.com/news/447903/bulak-ngijon-progo-river-boost-western-slemans-tourism",
-      "publishedAt": "2026-12-06T11:54:41+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "9066636803a5ad9f",
-      "title": "Indonesia stresses ASEAN centrality, resilience at Indo-Pacific forum",
-      "url": "https://en.antaranews.com/news/447891/indonesia-stresses-asean-centrality-resilience-at-indo-pacific-forum",
-      "publishedAt": "2026-12-06T10:47:26+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "0498bce9b541199a",
-      "title": "Prabowo links resource development to Indonesia's growth prospect",
-      "url": "https://en.antaranews.com/news/447887/prabowo-links-resource-development-to-indonesias-growth-prospect",
-      "publishedAt": "2026-12-06T10:38:18+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
-    },
-    {
-      "id": "44c29e6bba7d5fae",
-      "title": "OJK strengthens market conduct oversight to combat cross-border scams",
-      "url": "https://en.antaranews.com/news/447871/ojk-strengthens-market-conduct-oversight-to-combat-cross-border-scams",
-      "publishedAt": "2026-12-06T09:36:06+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-06T13:25:03.831113+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-08T13:40:00.395910+00:00",
+      "checkedAt": "2026-12-09T00:23:04.358807+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-08T13:40:00.395910+00:00",
+      "checkedAt": "2026-12-09T00:23:04.358807+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
