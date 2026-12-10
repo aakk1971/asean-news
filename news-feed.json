@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-09T11:56:34.361247+00:00",
-  "lastSuccessfulAt": "2026-12-09T11:56:34.361247+00:00",
-  "status": "partial",
+  "checkedAt": "2026-12-10T02:54:19.043587+00:00",
+  "lastSuccessfulAt": "2026-12-10T02:54:19.043587+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "1eb439a451d74779",
+      "title": "Sri Lanka calls for joint search and rescue training with Indonesia",
+      "url": "https://en.antaranews.com/news/448963/sri-lanka-calls-for-joint-search-and-rescue-training-with-indonesia",
+      "publishedAt": "2026-12-09T16:59:55+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-10T02:54:19.043587+00:00"
+    },
+    {
+      "id": "8a086b4a68dec69f",
+      "title": "Situbondo promotes tourism, agriculture and fisheries investments",
+      "url": "https://en.antaranews.com/news/448951/situbondo-promotes-tourism-agriculture-and-fisheries-investments",
+      "publishedAt": "2026-12-09T15:34:55+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-10T02:54:19.043587+00:00"
+    },
+    {
+      "id": "0ed0cab9675a2929",
+      "title": "INDEF urges manufacturing plan for Indonesia's electric sedan",
+      "url": "https://en.antaranews.com/news/448895/indef-urges-manufacturing-plan-for-indonesias-electric-sedan",
+      "publishedAt": "2026-12-09T14:10:11+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-10T02:54:19.043587+00:00"
+    },
+    {
+      "id": "8c35086addc498ce",
+      "title": "Indonesia aligns standards for EU trade deal rollout",
+      "url": "https://en.antaranews.com/news/448891/indonesia-aligns-standards-for-eu-trade-deal-rollout",
+      "publishedAt": "2026-12-09T14:00:14+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-10T02:54:19.043587+00:00"
+    },
     {
       "id": "5e11eba33647c711",
       "title": "RI to ratify IEU-CEPA via presidential regulation by end of 2026",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-07T12:31:36.611569+00:00"
-    },
-    {
-      "id": "a440ac2fa8cb5063",
-      "title": "Bali foreign currency exchange transactions hit Rp6.26 trillion",
-      "url": "https://en.antaranews.com/news/448011/bali-foreign-currency-exchange-transactions-hit-rp626-trillion",
-      "publishedAt": "2026-12-07T05:58:46+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-07T12:31:36.611569+00:00"
-    },
-    {
-      "id": "bcfe1f7da5a42e45",
-      "title": "Indonesia seeks private partners to develop ports",
-      "url": "https://en.antaranews.com/news/447971/indonesia-seeks-private-partners-to-develop-ports",
-      "publishedAt": "2026-12-06T23:39:53+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
-    },
-    {
-      "id": "3ece2cfec09944ae",
-      "title": "Industropolis Run boosts Batang's sports tourism ambitions",
-      "url": "https://en.antaranews.com/news/447967/industropolis-run-boosts-batangs-sports-tourism-ambitions",
-      "publishedAt": "2026-12-06T23:23:32+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
-    },
-    {
-      "id": "c7cbba65e561ba83",
-      "title": "Bobibos, Indonesian RON 98 biofuel, debuts in Timor-Leste",
-      "url": "https://en.antaranews.com/news/447963/bobibos-indonesian-ron-98-biofuel-debuts-in-timor-leste",
-      "publishedAt": "2026-12-06T23:16:05+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-07T02:51:36.016226+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-09T11:56:34.361247+00:00",
+      "checkedAt": "2026-12-10T02:54:19.043587+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-09T11:56:34.361247+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2026-12-10T02:54:19.043587+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
