@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T17:59:06.071910+00:00",
-  "lastSuccessfulAt": "2026-12-10T17:59:06.071910+00:00",
+  "checkedAt": "2026-12-11T09:08:26.774978+00:00",
+  "lastSuccessfulAt": "2026-12-11T09:08:26.774978+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "acfb8244156bc598",
+      "title": "Kadin seeks to boost investment driving RI's economic growth",
+      "url": "https://en.antaranews.com/news/449391/kadin-seeks-to-boost-investment-driving-ris-economic-growth",
+      "publishedAt": "2026-12-11T08:55:31+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-11T09:08:26.774978+00:00"
+    },
+    {
+      "id": "b839ffd507728467",
+      "title": "Indonesia prepares roadmap for Muslim-friendly tourism development",
+      "url": "https://en.antaranews.com/news/449371/indonesia-prepares-roadmap-for-muslim-friendly-tourism-development",
+      "publishedAt": "2026-12-11T07:59:59+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-11T09:08:26.774978+00:00"
+    },
     {
       "id": "26347053f81e5709",
       "title": "Indonesia vows to safeguard fiscal credibility amid Fed rate hike",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
-    },
-    {
-      "id": "809e07fdf8a92b76",
-      "title": "Indonesia's coffee exports provide job for 1.84 mln workers: Ministry",
-      "url": "https://en.antaranews.com/news/448555/indonesias-coffee-exports-provide-job-for-184-mln-workers-ministry",
-      "publishedAt": "2026-12-08T14:37:27+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
-    },
-    {
-      "id": "cc4d6e0b67a31637",
-      "title": "Gov't restricts three-axle vehicles during Christmas, New Year period",
-      "url": "https://en.antaranews.com/news/448539/govt-restricts-three-axle-vehicles-during-christmas-new-year-period",
-      "publishedAt": "2026-12-08T13:57:02+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-09T00:23:04.358807+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-10T17:59:06.071910+00:00",
+      "checkedAt": "2026-12-11T09:08:26.774978+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-10T17:59:06.071910+00:00",
+      "checkedAt": "2026-12-11T09:08:26.774978+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
