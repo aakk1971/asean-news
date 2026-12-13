@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T07:03:48.498332+00:00",
-  "lastSuccessfulAt": "2026-12-13T07:03:48.498332+00:00",
+  "checkedAt": "2026-12-13T22:46:31.322043+00:00",
+  "lastSuccessfulAt": "2026-12-13T22:46:31.322043+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "1e1352f1d6c3dc1e",
+      "title": "Indonesia pitches energy, EV battery projects to UAE investors",
+      "url": "https://en.antaranews.com/news/449755/indonesia-pitches-energy-ev-battery-projects-to-uaeinvestors",
+      "publishedAt": "2026-12-13T09:50:28+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-13T22:46:31.322043+00:00"
+    },
+    {
+      "id": "26a2ad5d7d3b25b6",
+      "title": "Indonesia's business matching generates US$364.72 million",
+      "url": "https://en.antaranews.com/news/449711/indonesias-business-matching-generates-us36472-million",
+      "publishedAt": "2026-12-13T08:09:47+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-13T22:46:31.322043+00:00"
+    },
     {
       "id": "54b2d8cdacfcbed6",
       "title": "Food self-sufficiency strengthens Indonesia against global volatility",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "c73f70ffb92f3e3c",
-      "title": "Nglanggeran tourism village unveils new logo to boost promotion",
-      "url": "https://en.antaranews.com/news/449247/nglanggeran-tourism-village-unveils-new-logo-to-boost-promotion",
-      "publishedAt": "2026-12-10T12:55:55+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "ffb0d5eb6d9c716c",
-      "title": "Ministry promotes turning plastic waste into fashion products",
-      "url": "https://en.antaranews.com/news/449231/ministry-promotes-turning-plastic-waste-into-fashion-products",
-      "publishedAt": "2026-12-10T12:26:20+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-13T07:03:48.498332+00:00",
+      "checkedAt": "2026-12-13T22:46:31.322043+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-13T07:03:48.498332+00:00",
+      "checkedAt": "2026-12-13T22:46:31.322043+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
