@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T17:26:39.936324+00:00",
-  "lastSuccessfulAt": "2026-12-12T17:26:39.936324+00:00",
+  "checkedAt": "2026-12-13T07:03:48.498332+00:00",
+  "lastSuccessfulAt": "2026-12-13T07:03:48.498332+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "54b2d8cdacfcbed6",
+      "title": "Food self-sufficiency strengthens Indonesia against global volatility",
+      "url": "https://en.antaranews.com/news/449687/food-self-sufficiency-strengthens-indonesia-against-global-volatility",
+      "publishedAt": "2026-12-13T01:22:43+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-13T07:03:48.498332+00:00"
+    },
+    {
+      "id": "671a79fd315339f1",
+      "title": "Business chamber expects VP Amran to accelerate economic reform",
+      "url": "https://en.antaranews.com/news/449683/business-chamber-expects-vp-amran-to-accelerate-economic-reform",
+      "publishedAt": "2026-12-13T01:00:12+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-13T07:03:48.498332+00:00"
+    },
     {
       "id": "63b6b411112766b4",
       "title": "Govt anticipates 127.78 mln travellers for year-end holidays",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "9a6809ee600a621d",
-      "title": "RI Govt weighs expanding incentives for locally made hybrid vehicles",
-      "url": "https://en.antaranews.com/news/449207/ri-govt-weighs-expanding-incentives-for-locally-made-hybrid-vehicles",
-      "publishedAt": "2026-12-10T11:34:08+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "bc6fc2d2457ed1a7",
-      "title": "Blue carbon can drive coastal growth, protect marine ecosystems",
-      "url": "https://en.antaranews.com/news/449199/blue-carbon-can-drive-coastal-growth-protect-marine-ecosystems",
-      "publishedAt": "2026-12-10T11:11:13+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-12T17:26:39.936324+00:00",
+      "checkedAt": "2026-12-13T07:03:48.498332+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-12T17:26:39.936324+00:00",
+      "checkedAt": "2026-12-13T07:03:48.498332+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
