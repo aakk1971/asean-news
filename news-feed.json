@@ -1,9 +1,69 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T22:46:31.322043+00:00",
-  "lastSuccessfulAt": "2026-12-13T22:46:31.322043+00:00",
+  "checkedAt": "2026-12-14T10:17:55.976908+00:00",
+  "lastSuccessfulAt": "2026-12-14T10:17:55.976908+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "d0f89ecfd7b67bbf",
+      "title": "Indonesia targets 20,000 operational village cooperatives by year-end",
+      "url": "https://en.antaranews.com/news/449899/indonesia-targets-20000-operational-village-cooperatives-by-year-end",
+      "publishedAt": "2026-12-14T09:41:12+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
+    },
+    {
+      "id": "b8159ad3aa025cc9",
+      "title": "Prabowo to streamline SOEs to only 70 companies by 2027",
+      "url": "https://en.antaranews.com/news/449839/prabowo-to-streamline-soes-to-only-70-companies-by-2027",
+      "publishedAt": "2026-12-14T07:26:54+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
+    },
+    {
+      "id": "3ce27f404e84e212",
+      "title": "Indonesia bags over US$300 billion in investment commitments: Prabowo",
+      "url": "https://en.antaranews.com/news/449835/indonesia-bags-over-us300-billion-in-investment-commitments-prabowo",
+      "publishedAt": "2026-12-14T07:18:48+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
+    },
+    {
+      "id": "21e230ee83ae10c6",
+      "title": "Indonesia, US seal seven strategic partnerships worth US$3.4 billion",
+      "url": "https://en.antaranews.com/news/449819/indonesia-us-seal-seven-strategic-partnerships-worth-us34-billion",
+      "publishedAt": "2026-12-14T05:00:14+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
+    },
+    {
+      "id": "2f27710e5ccbb38f",
+      "title": "RI targets 50 pct EU trade jump within three years of trade pact",
+      "url": "https://en.antaranews.com/news/449815/ri-targets-50-pct-eu-trade-jump-within-three-years-of-trade-pact",
+      "publishedAt": "2026-12-14T04:37:47+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
+    },
     {
       "id": "1e1352f1d6c3dc1e",
       "title": "Indonesia pitches energy, EV battery projects to UAE investors",
@@ -303,66 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-11T09:08:26.774978+00:00"
-    },
-    {
-      "id": "26347053f81e5709",
-      "title": "Indonesia vows to safeguard fiscal credibility amid Fed rate hike",
-      "url": "https://en.antaranews.com/news/449291/indonesia-vows-to-safeguard-fiscal-credibility-amid-fed-rate-hike",
-      "publishedAt": "2026-12-10T16:51:12+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "9a5df4c544733c9c",
-      "title": "Indonesia's 100 GWp solar plant to cut 140 mln tons of emissions: govt",
-      "url": "https://en.antaranews.com/news/449263/indonesias-100-gwp-solar-plant-to-cut-140-mln-tons-of-emissions-govt",
-      "publishedAt": "2026-12-10T14:31:51+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "0d625a4cd731edfc",
-      "title": "Indonesia plans fish reference price to lift fishers' bargaining power",
-      "url": "https://en.antaranews.com/news/449259/indonesia-plans-fish-reference-price-to-lift-fishers-bargaining-power",
-      "publishedAt": "2026-12-10T13:59:22+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "a07331ae61386908",
-      "title": "OJK strengthens cross-border cooperation to combat financial fraud",
-      "url": "https://en.antaranews.com/news/449255/ojk-strengthens-cross-border-cooperation-to-combat-financial-fraud",
-      "publishedAt": "2026-12-10T13:37:38+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
-    },
-    {
-      "id": "2a043222cefa0528",
-      "title": "Some 990,000 borrowers graduate from govt's subsidized microcredit",
-      "url": "https://en.antaranews.com/news/449251/some-990000-borrowers-graduate-from-govts-subsidized-microcredit",
-      "publishedAt": "2026-12-10T13:01:38+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-10T17:59:06.071910+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-13T22:46:31.322043+00:00",
+      "checkedAt": "2026-12-14T10:17:55.976908+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-13T22:46:31.322043+00:00",
+      "checkedAt": "2026-12-14T10:17:55.976908+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
