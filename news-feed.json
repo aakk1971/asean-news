@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T14:37:43.979783+00:00",
-  "lastSuccessfulAt": "2026-12-16T14:37:43.979783+00:00",
+  "checkedAt": "2026-12-16T22:24:41.741935+00:00",
+  "lastSuccessfulAt": "2026-12-16T22:24:41.741935+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "01b570f338bf2ca4",
+      "title": "Deputy Minister picks PAL to build Geomarin V survey vessel",
+      "url": "https://en.antaranews.com/news/450350/deputy-minister-picks-pal-to-build-geomarin-v-survey-vessel",
+      "publishedAt": "2026-12-16T15:14:39+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T22:24:41.741935+00:00"
+    },
+    {
+      "id": "d0c029911ccb056f",
+      "title": "Ministry identifies traffic-, disaster-prone spots for holiday season",
+      "url": "https://en.antaranews.com/news/450344/ministry-identifies-traffic-disaster-prone-spots-for-holiday-season",
+      "publishedAt": "2026-12-16T15:11:42+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T22:24:41.741935+00:00"
+    },
     {
       "id": "4eb8244d3411b99a",
       "title": "Indonesia, Saudi Arabia move closer to QRIS payments for pilgrims",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
-    },
-    {
-      "id": "c315f1ed4354dfcd",
-      "title": "Indonesia sets November crude price at US$95.11 per barrel",
-      "url": "https://en.antaranews.com/news/449939/indonesia-sets-november-crude-price-at-us9511-per-barrel",
-      "publishedAt": "2026-12-14T11:51:19+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
-    },
-    {
-      "id": "2f4e58bdfd5cbced",
-      "title": "Government procurement agency expected to boost efficiency: minister",
-      "url": "https://en.antaranews.com/news/449919/government-procurement-agency-expected-to-boost-efficiency-minister",
-      "publishedAt": "2026-12-14T10:47:12+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-16T14:37:43.979783+00:00",
+      "checkedAt": "2026-12-16T22:24:41.741935+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-16T14:37:43.979783+00:00",
+      "checkedAt": "2026-12-16T22:24:41.741935+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
