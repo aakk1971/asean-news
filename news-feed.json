@@ -1,9 +1,81 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T03:15:03.081766+00:00",
-  "lastSuccessfulAt": "2026-12-16T03:15:03.081766+00:00",
+  "checkedAt": "2026-12-16T14:37:43.979783+00:00",
+  "lastSuccessfulAt": "2026-12-16T14:37:43.979783+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "4eb8244d3411b99a",
+      "title": "Indonesia, Saudi Arabia move closer to QRIS payments for pilgrims",
+      "url": "https://en.antaranews.com/news/450332/indonesia-saudi-arabia-move-closer-to-qris-payments-for-pilgrims",
+      "publishedAt": "2026-12-16T14:13:07+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
+    },
+    {
+      "id": "2d6e6623a3fa5bef",
+      "title": "RI's agricultural products secure Rp119.45 bln transaction in Jeddah",
+      "url": "https://en.antaranews.com/news/450302/ris-agricultural-products-secure-rp11945-bln-transaction-in-jeddah",
+      "publishedAt": "2026-12-16T12:50:50+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
+    },
+    {
+      "id": "01ea39916667a401",
+      "title": "VP taps Kadin to accelerate investment in Papua",
+      "url": "https://en.antaranews.com/news/450257/vp-taps-kadin-to-accelerate-investment-in-papua",
+      "publishedAt": "2026-12-16T09:18:56+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
+    },
+    {
+      "id": "75674521501b1766",
+      "title": "Govt seeks more investment to improve Papuans' welfare",
+      "url": "https://en.antaranews.com/news/450236/govt-seeks-more-investment-to-improve-papuans-welfare",
+      "publishedAt": "2026-12-16T08:39:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
+    },
+    {
+      "id": "49bdd27388c5011b",
+      "title": "Govt rolls out year-end stimulus maintaining public purchasing power",
+      "url": "https://en.antaranews.com/news/450227/govt-rolls-out-year-end-stimulus-maintaining-public-purchasing-power",
+      "publishedAt": "2026-12-16T08:17:41+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
+    },
+    {
+      "id": "c8709a119402d80c",
+      "title": "Batteries, semiconductors among strategic RI-South Korea cooperation",
+      "url": "https://en.antaranews.com/news/450203/batteries-semiconductors-among-strategic-ri-south-korea-cooperation",
+      "publishedAt": "2026-12-16T07:04:28+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
+    },
     {
       "id": "78c55f77c81080d8",
       "title": "Indonesian cooperatives venture into CPO processing, solar power",
@@ -291,78 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
-    },
-    {
-      "id": "d0f89ecfd7b67bbf",
-      "title": "Indonesia targets 20,000 operational village cooperatives by year-end",
-      "url": "https://en.antaranews.com/news/449899/indonesia-targets-20000-operational-village-cooperatives-by-year-end",
-      "publishedAt": "2026-12-14T09:41:12+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
-    },
-    {
-      "id": "b8159ad3aa025cc9",
-      "title": "Prabowo to streamline SOEs to only 70 companies by 2027",
-      "url": "https://en.antaranews.com/news/449839/prabowo-to-streamline-soes-to-only-70-companies-by-2027",
-      "publishedAt": "2026-12-14T07:26:54+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
-    },
-    {
-      "id": "3ce27f404e84e212",
-      "title": "Indonesia bags over US$300 billion in investment commitments: Prabowo",
-      "url": "https://en.antaranews.com/news/449835/indonesia-bags-over-us300-billion-in-investment-commitments-prabowo",
-      "publishedAt": "2026-12-14T07:18:48+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
-    },
-    {
-      "id": "21e230ee83ae10c6",
-      "title": "Indonesia, US seal seven strategic partnerships worth US$3.4 billion",
-      "url": "https://en.antaranews.com/news/449819/indonesia-us-seal-seven-strategic-partnerships-worth-us34-billion",
-      "publishedAt": "2026-12-14T05:00:14+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
-    },
-    {
-      "id": "2f27710e5ccbb38f",
-      "title": "RI targets 50 pct EU trade jump within three years of trade pact",
-      "url": "https://en.antaranews.com/news/449815/ri-targets-50-pct-eu-trade-jump-within-three-years-of-trade-pact",
-      "publishedAt": "2026-12-14T04:37:47+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-14T10:17:55.976908+00:00"
-    },
-    {
-      "id": "1e1352f1d6c3dc1e",
-      "title": "Indonesia pitches energy, EV battery projects to UAE investors",
-      "url": "https://en.antaranews.com/news/449755/indonesia-pitches-energy-ev-battery-projects-to-uaeinvestors",
-      "publishedAt": "2026-12-13T09:50:28+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-13T22:46:31.322043+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-16T03:15:03.081766+00:00",
+      "checkedAt": "2026-12-16T14:37:43.979783+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-16T03:15:03.081766+00:00",
+      "checkedAt": "2026-12-16T14:37:43.979783+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
