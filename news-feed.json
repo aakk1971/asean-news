@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T22:24:41.741935+00:00",
-  "lastSuccessfulAt": "2026-12-16T22:24:41.741935+00:00",
+  "checkedAt": "2026-12-17T02:45:43.396018+00:00",
+  "lastSuccessfulAt": "2026-12-17T02:45:43.396018+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "a85d965b83536586",
+      "title": "Indonesia targets January 1 rollout for zero-percent IEU-CEPA tariffs",
+      "url": "https://en.antaranews.com/news/450365/indonesia-targets-january-1-rollout-for-zero-percent-ieu-cepa-tariffs",
+      "publishedAt": "2026-12-16T22:27:14+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-17T02:45:43.396018+00:00"
+    },
     {
       "id": "01b570f338bf2ca4",
       "title": "Deputy Minister picks PAL to build Geomarin V survey vessel",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
-    },
-    {
-      "id": "6c35755c3f30941a",
-      "title": "Indonesia sends machinery to recover agriculture in unrest-hit Wamena",
-      "url": "https://en.antaranews.com/news/449943/indonesia-sends-machinery-to-recover-agriculture-in-unrest-hit-wamena",
-      "publishedAt": "2026-12-14T12:06:38+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-16T22:24:41.741935+00:00",
+      "checkedAt": "2026-12-17T02:45:43.396018+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-16T22:24:41.741935+00:00",
+      "checkedAt": "2026-12-17T02:45:43.396018+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
