@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T15:45:53.736671+00:00",
-  "lastSuccessfulAt": "2026-12-17T15:45:53.736671+00:00",
-  "status": "ok",
+  "checkedAt": "2026-12-17T20:03:26.186071+00:00",
+  "lastSuccessfulAt": "2026-12-17T20:03:26.186071+00:00",
+  "status": "partial",
   "items": [
+    {
+      "id": "8b08be40a4646720",
+      "title": "Indonesia to boost high, quality growth for 2027 development: Govt",
+      "url": "https://en.antaranews.com/news/450506/indonesia-to-boost-high-quality-growth-for-2027-development-govt",
+      "publishedAt": "2026-12-17T15:54:44+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-17T20:03:26.186071+00:00"
+    },
     {
       "id": "20f08aaec0b443e0",
       "title": "Housing Minister pushes apartment block construction in Tangerang",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-16T03:15:03.081766+00:00"
-    },
-    {
-      "id": "f9c3ae16f0ad671d",
-      "title": "Batam Centre Ferry Terminal to expand capacity for more passengers",
-      "url": "https://en.antaranews.com/news/450098/batam-centre-ferry-terminal-to-expand-capacity-for-more-passengers",
-      "publishedAt": "2026-12-15T09:12:08+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-16T03:15:03.081766+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-17T15:45:53.736671+00:00",
+      "checkedAt": "2026-12-17T20:03:26.186071+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-17T15:45:53.736671+00:00",
-      "ok": true,
-      "itemsFound": 0
+      "checkedAt": "2026-12-17T20:03:26.186071+00:00",
+      "ok": false,
+      "error": "ParseError: no element found: line 1, column 0"
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
