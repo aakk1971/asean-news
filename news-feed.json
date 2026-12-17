@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T02:45:43.396018+00:00",
-  "lastSuccessfulAt": "2026-12-17T02:45:43.396018+00:00",
+  "checkedAt": "2026-12-17T08:57:22.722911+00:00",
+  "lastSuccessfulAt": "2026-12-17T08:57:22.722911+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "2511855e0915716a",
+      "title": "Prabowo wants Indonesia to strengthen cooperation with China, VP says",
+      "url": "https://en.antaranews.com/news/450416/prabowo-wants-indonesia-to-strengthen-cooperation-with-china-vp-says",
+      "publishedAt": "2026-12-17T08:26:29+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-17T08:57:22.722911+00:00"
+    },
     {
       "id": "a85d965b83536586",
       "title": "Indonesia targets January 1 rollout for zero-percent IEU-CEPA tariffs",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
-    },
-    {
-      "id": "ae89efaae6653a7f",
-      "title": "Indonesia, South Korea turn decommissioned oil rigs into fish habitats",
-      "url": "https://en.antaranews.com/news/449955/indonesia-south-korea-turn-decommissioned-oil-rigs-into-fish-habitats",
-      "publishedAt": "2026-12-14T13:09:59+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-15T07:47:22.547900+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-17T02:45:43.396018+00:00",
+      "checkedAt": "2026-12-17T08:57:22.722911+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-17T02:45:43.396018+00:00",
+      "checkedAt": "2026-12-17T08:57:22.722911+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
