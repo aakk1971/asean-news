@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T15:42:47.072450+00:00",
-  "lastSuccessfulAt": "2026-12-18T15:42:47.072450+00:00",
-  "status": "partial",
+  "checkedAt": "2026-12-18T20:09:30.963340+00:00",
+  "lastSuccessfulAt": "2026-12-18T20:09:30.963340+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "430394d4d3378103",
+      "title": "Indonesia allocates Rp4.28 tln for 2027 entrepreneurship development",
+      "url": "https://en.antaranews.com/news/450665/indonesia-allocates-rp428-tln-for-2027-entrepreneurship-development",
+      "publishedAt": "2026-12-18T17:03:21+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-18T20:09:30.963340+00:00"
+    },
+    {
+      "id": "259f1b3429dbb4ee",
+      "title": "VP calls for linking Papua's coffee to global market demand",
+      "url": "https://en.antaranews.com/news/450662/vp-calls-for-linking-papuas-coffee-to-global-market-demand",
+      "publishedAt": "2026-12-18T16:16:26+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-18T20:09:30.963340+00:00"
+    },
     {
       "id": "4441e7823e26d817",
       "title": "Indonesia seeks stronger veterinary services to boost livestock",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
-    },
-    {
-      "id": "75674521501b1766",
-      "title": "Govt seeks more investment to improve Papuans' welfare",
-      "url": "https://en.antaranews.com/news/450236/govt-seeks-more-investment-to-improve-papuans-welfare",
-      "publishedAt": "2026-12-16T08:39:53+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
-    },
-    {
-      "id": "49bdd27388c5011b",
-      "title": "Govt rolls out year-end stimulus maintaining public purchasing power",
-      "url": "https://en.antaranews.com/news/450227/govt-rolls-out-year-end-stimulus-maintaining-public-purchasing-power",
-      "publishedAt": "2026-12-16T08:17:41+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-18T15:42:47.072450+00:00",
+      "checkedAt": "2026-12-18T20:09:30.963340+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-18T15:42:47.072450+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2026-12-18T20:09:30.963340+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
