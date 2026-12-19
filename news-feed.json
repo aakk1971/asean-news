@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T02:44:45.423075+00:00",
-  "lastSuccessfulAt": "2026-12-19T02:44:45.423075+00:00",
+  "checkedAt": "2026-12-19T08:42:25.119592+00:00",
+  "lastSuccessfulAt": "2026-12-19T08:42:25.119592+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "5dec25b47062977c",
+      "title": "Indonesia secures 18 percent cap on additional US tariffs: minister",
+      "url": "https://en.antaranews.com/news/450686/indonesia-secures-18-percent-cap-on-additional-us-tariffs-minister",
+      "publishedAt": "2026-12-19T08:11:11+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-19T08:42:25.119592+00:00"
+    },
+    {
+      "id": "7e58740e509176eb",
+      "title": "Indonesia-EU trade targeted to grow 30 percent under IEU-CEPA",
+      "url": "https://en.antaranews.com/news/450683/indonesia-eu-trade-targeted-to-grow-30-percent-under-ieu-cepa",
+      "publishedAt": "2026-12-19T07:16:07+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-19T08:42:25.119592+00:00"
+    },
+    {
+      "id": "0a914fde29b8b506",
+      "title": "Indonesia readies Rp31.7 tln stimulus to support 6 pct growth in 2027",
+      "url": "https://en.antaranews.com/news/450680/indonesia-readies-rp317-tln-stimulus-to-support-6-pct-growth-in-2027",
+      "publishedAt": "2026-12-19T06:24:44+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-19T08:42:25.119592+00:00"
+    },
     {
       "id": "430394d4d3378103",
       "title": "Indonesia allocates Rp4.28 tln for 2027 entrepreneurship development",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-16T22:24:41.741935+00:00"
-    },
-    {
-      "id": "4eb8244d3411b99a",
-      "title": "Indonesia, Saudi Arabia move closer to QRIS payments for pilgrims",
-      "url": "https://en.antaranews.com/news/450332/indonesia-saudi-arabia-move-closer-to-qris-payments-for-pilgrims",
-      "publishedAt": "2026-12-16T14:13:07+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
-    },
-    {
-      "id": "2d6e6623a3fa5bef",
-      "title": "RI's agricultural products secure Rp119.45 bln transaction in Jeddah",
-      "url": "https://en.antaranews.com/news/450302/ris-agricultural-products-secure-rp11945-bln-transaction-in-jeddah",
-      "publishedAt": "2026-12-16T12:50:50+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
-    },
-    {
-      "id": "01ea39916667a401",
-      "title": "VP taps Kadin to accelerate investment in Papua",
-      "url": "https://en.antaranews.com/news/450257/vp-taps-kadin-to-accelerate-investment-in-papua",
-      "publishedAt": "2026-12-16T09:18:56+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-16T14:37:43.979783+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-19T02:44:45.423075+00:00",
+      "checkedAt": "2026-12-19T08:42:25.119592+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-19T02:44:45.423075+00:00",
+      "checkedAt": "2026-12-19T08:42:25.119592+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
