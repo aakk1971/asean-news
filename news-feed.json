@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T14:45:02.915566+00:00",
-  "lastSuccessfulAt": "2026-12-19T14:45:02.915566+00:00",
+  "checkedAt": "2026-12-19T18:55:45.254035+00:00",
+  "lastSuccessfulAt": "2026-12-19T18:55:45.254035+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "f7c4cc2801080240",
+      "title": "PLN seeks US$188 billion to accelerate energy transition",
+      "url": "https://en.antaranews.com/news/450764/pln-seeks-us188-billion-to-accelerate-energy-transition",
+      "publishedAt": "2026-12-19T16:41:22+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-19T18:55:45.254035+00:00"
+    },
+    {
+      "id": "ccafc0d070ed7049",
+      "title": "Soekarno-Hatta operates 4 command posts for year-end holiday travel",
+      "url": "https://en.antaranews.com/news/450761/soekarno-hatta-operates-4-command-posts-for-year-end-holiday-travel",
+      "publishedAt": "2026-12-19T16:30:05+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-19T18:55:45.254035+00:00"
+    },
+    {
+      "id": "4525bc774e169ccd",
+      "title": "Indonesia readies heavy equipment for year-end travel season",
+      "url": "https://en.antaranews.com/news/450758/indonesia-readies-heavy-equipment-for-year-end-travel-season",
+      "publishedAt": "2026-12-19T16:20:42+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-19T18:55:45.254035+00:00"
+    },
     {
       "id": "a276f6f087a35c19",
       "title": "PLN plans 55 GWp solar buildout to cut power-sector fuel use",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "8198cbc86e4a7941",
-      "title": "Indonesia eyes village cooperatives for subsidy distribution",
-      "url": "https://en.antaranews.com/news/450458/indonesia-eyes-village-cooperatives-for-subsidy-distribution",
-      "publishedAt": "2026-12-17T10:36:36+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "78b47277f65288d7",
-      "title": "Indonesian govt targets higher fishermen's welfare by 2027",
-      "url": "https://en.antaranews.com/news/450449/indonesian-govt-targets-higher-fishermenswelfare-by-2027",
-      "publishedAt": "2026-12-17T10:24:30+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "a51cd3fc3dd9c191",
-      "title": "RI eyes 1 million hectares farmland for soybean self-sufficiency",
-      "url": "https://en.antaranews.com/news/450440/ri-eyes-1-million-hectares-farmland-for-soybean-self-sufficiency",
-      "publishedAt": "2026-12-17T09:21:27+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-19T14:45:02.915566+00:00",
+      "checkedAt": "2026-12-19T18:55:45.254035+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-19T14:45:02.915566+00:00",
+      "checkedAt": "2026-12-19T18:55:45.254035+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
