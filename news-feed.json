@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T05:49:27.386631+00:00",
-  "lastSuccessfulAt": "2026-12-20T05:49:27.386631+00:00",
+  "checkedAt": "2026-12-20T11:17:19.638583+00:00",
+  "lastSuccessfulAt": "2026-12-20T11:17:19.638583+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "a19a88256c39a178",
+      "title": "Java toll roads 95 percent ready for Christmas, New Year: Minister",
+      "url": "https://en.antaranews.com/news/450830/java-toll-roads-95-percent-ready-for-christmas-new-year-minister",
+      "publishedAt": "2026-12-20T09:47:30+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-20T11:17:19.638583+00:00"
+    },
+    {
+      "id": "4164531a9038e4f7",
+      "title": "Holiday travelers urged to use Christmas, New Year rest posts",
+      "url": "https://en.antaranews.com/news/450827/holiday-travelers-urged-to-use-christmas-new-year-rest-posts",
+      "publishedAt": "2026-12-20T09:40:23+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-20T11:17:19.638583+00:00"
+    },
+    {
+      "id": "b81d187829f3fea4",
+      "title": "Minister urges graduates to consider modern cooperatives for jobs",
+      "url": "https://en.antaranews.com/news/450812/minister-urges-graduates-to-consider-modern-cooperatives-for-jobs",
+      "publishedAt": "2026-12-20T08:32:36+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-20T11:17:19.638583+00:00"
+    },
     {
       "id": "f7c4cc2801080240",
       "title": "PLN seeks US$188 billion to accelerate energy transition",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "902bdf425aa5bb3b",
-      "title": "Local innovations help Indonesia accelerate SDG progress",
-      "url": "https://en.antaranews.com/news/450467/local-innovations-help-indonesia-accelerate-sdgprogress",
-      "publishedAt": "2026-12-17T11:03:03+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "cbf52fd30a7303ee",
-      "title": "Indonesia promotes thematic villages to boost rural economy",
-      "url": "https://en.antaranews.com/news/450464/indonesia-promotes-thematic-villages-to-boost-rural-economy",
-      "publishedAt": "2026-12-17T10:53:07+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "3a9b59adaef49c83",
-      "title": "Indonesia, China urged to deepen ties to boost growth",
-      "url": "https://en.antaranews.com/news/450461/indonesia-china-urged-to-deepen-ties-to-boost-growth",
-      "publishedAt": "2026-12-17T10:45:12+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-20T05:49:27.386631+00:00",
+      "checkedAt": "2026-12-20T11:17:19.638583+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-20T05:49:27.386631+00:00",
+      "checkedAt": "2026-12-20T11:17:19.638583+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
