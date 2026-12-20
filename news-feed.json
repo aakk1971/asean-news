@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T11:17:19.638583+00:00",
-  "lastSuccessfulAt": "2026-12-20T11:17:19.638583+00:00",
+  "checkedAt": "2026-12-20T16:14:27.993681+00:00",
+  "lastSuccessfulAt": "2026-12-20T16:14:27.993681+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "12eddc1250fae717",
+      "title": "Indonesia plans 2027 program to benefit middle-class households",
+      "url": "https://en.antaranews.com/news/450836/indonesia-plans-2027-program-to-benefit-middle-class-households",
+      "publishedAt": "2026-12-20T11:54:13+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-20T16:14:27.993681+00:00"
+    },
+    {
+      "id": "010a3f5f8bfd2af0",
+      "title": "Tourism businesses prepare activities for families during holidays",
+      "url": "https://en.antaranews.com/news/450833/tourism-businesses-prepare-activities-for-families-during-holidays",
+      "publishedAt": "2026-12-20T11:23:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-20T16:14:27.993681+00:00"
+    },
     {
       "id": "a19a88256c39a178",
       "title": "Java toll roads 95 percent ready for Christmas, New Year: Minister",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "0ed80ae994b0a94e",
-      "title": "Some 1.46 mln vehicles projected to leave Jakarta for year-end holiday",
-      "url": "https://en.antaranews.com/news/450476/some-146-mln-vehicles-projected-to-leave-jakarta-for-year-end-holiday",
-      "publishedAt": "2026-12-17T11:26:21+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
-    },
-    {
-      "id": "cb44c0638312eb24",
-      "title": "Ministry targets 40,000 Mini RAS fish farming units in 2027",
-      "url": "https://en.antaranews.com/news/450470/ministry-targets-40000-mini-ras-fish-farming-units-in-2027",
-      "publishedAt": "2026-12-17T11:05:17+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-17T15:45:53.736671+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-20T11:17:19.638583+00:00",
+      "checkedAt": "2026-12-20T16:14:27.993681+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-20T11:17:19.638583+00:00",
+      "checkedAt": "2026-12-20T16:14:27.993681+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
