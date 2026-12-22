@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T01:51:17.696302+00:00",
-  "lastSuccessfulAt": "2026-12-22T01:51:17.696302+00:00",
+  "checkedAt": "2026-12-22T08:18:50.748024+00:00",
+  "lastSuccessfulAt": "2026-12-22T08:18:50.748024+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "154537e6c845c837",
+      "title": "Indonesia pilots e-certificates for live fish exports to EU",
+      "url": "https://en.antaranews.com/news/451028/indonesia-pilots-e-certificates-for-live-fish-exports-to-eu",
+      "publishedAt": "2026-12-22T06:10:56+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
+    },
+    {
+      "id": "e6e6aaf7bf720c4b",
+      "title": "Indonesia prepares exporters for fresh durian shipments to China",
+      "url": "https://en.antaranews.com/news/451016/indonesia-prepares-exporters-for-fresh-durian-shipments-to-china",
+      "publishedAt": "2026-12-22T05:55:59+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
+    },
+    {
+      "id": "6b9dcc8370a4ab5f",
+      "title": "Prabowo receives report on Mini RAS protein self-sufficiency plan",
+      "url": "https://en.antaranews.com/news/451010/prabowo-receives-report-on-mini-ras-protein-self-sufficiency-plan",
+      "publishedAt": "2026-12-22T05:18:43+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
+    },
+    {
+      "id": "bf4fc75da6c486a1",
+      "title": "RI to form task force securing China market access for five fruits",
+      "url": "https://en.antaranews.com/news/451004/ri-to-form-task-force-securing-china-market-access-for-five-fruits",
+      "publishedAt": "2026-12-22T04:33:50+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
+    },
     {
       "id": "bb717e9d50dcfdbf",
       "title": "Indonesia to roll out new incentives for middle class in 2027",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-20T11:17:19.638583+00:00"
-    },
-    {
-      "id": "4164531a9038e4f7",
-      "title": "Holiday travelers urged to use Christmas, New Year rest posts",
-      "url": "https://en.antaranews.com/news/450827/holiday-travelers-urged-to-use-christmas-new-year-rest-posts",
-      "publishedAt": "2026-12-20T09:40:23+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-20T11:17:19.638583+00:00"
-    },
-    {
-      "id": "b81d187829f3fea4",
-      "title": "Minister urges graduates to consider modern cooperatives for jobs",
-      "url": "https://en.antaranews.com/news/450812/minister-urges-graduates-to-consider-modern-cooperatives-for-jobs",
-      "publishedAt": "2026-12-20T08:32:36+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-20T11:17:19.638583+00:00"
-    },
-    {
-      "id": "f7c4cc2801080240",
-      "title": "PLN seeks US$188 billion to accelerate energy transition",
-      "url": "https://en.antaranews.com/news/450764/pln-seeks-us188-billion-to-accelerate-energy-transition",
-      "publishedAt": "2026-12-19T16:41:22+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-19T18:55:45.254035+00:00"
-    },
-    {
-      "id": "ccafc0d070ed7049",
-      "title": "Soekarno-Hatta operates 4 command posts for year-end holiday travel",
-      "url": "https://en.antaranews.com/news/450761/soekarno-hatta-operates-4-command-posts-for-year-end-holiday-travel",
-      "publishedAt": "2026-12-19T16:30:05+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-19T18:55:45.254035+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-22T01:51:17.696302+00:00",
+      "checkedAt": "2026-12-22T08:18:50.748024+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-22T01:51:17.696302+00:00",
+      "checkedAt": "2026-12-22T08:18:50.748024+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
