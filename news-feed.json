@@ -1,9 +1,69 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T01:42:54.942606+00:00",
-  "lastSuccessfulAt": "2026-12-23T01:42:54.942606+00:00",
+  "checkedAt": "2026-12-23T07:56:33.659304+00:00",
+  "lastSuccessfulAt": "2026-12-23T07:56:33.659304+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "5f3b5f84135fe5ad",
+      "title": "Indonesia's airports expect 623,000 travelers at holiday peak",
+      "url": "https://en.antaranews.com/news/451196/indonesias-airports-expect-623000-travelers-at-holiday-peak",
+      "publishedAt": "2026-12-23T07:43:28+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
+    },
+    {
+      "id": "98653605a6185922",
+      "title": "Indonesia records US$9.65 bln creative economy investments in 2026",
+      "url": "https://en.antaranews.com/news/451169/indonesia-records-us965-bln-creative-economy-investments-in-2026",
+      "publishedAt": "2026-12-23T06:47:10+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
+    },
+    {
+      "id": "4ba4b21718fee0ad",
+      "title": "Indonesia eyes 1,000 productivity experts to boost business efficiency",
+      "url": "https://en.antaranews.com/news/451157/indonesia-eyes-1000-productivity-experts-to-boost-business-efficiency",
+      "publishedAt": "2026-12-23T06:36:44+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
+    },
+    {
+      "id": "bc78953198d67bbc",
+      "title": "Indonesia eyes Papua's sago industry to create thousands of jobs",
+      "url": "https://en.antaranews.com/news/451154/indonesia-eyes-papuas-sago-industry-to-create-thousands-of-jobs",
+      "publishedAt": "2026-12-23T06:03:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
+    },
+    {
+      "id": "27516ae90bca55ce",
+      "title": "Indonesia's Vice President holds 6 a.m. meeting with top economists",
+      "url": "https://en.antaranews.com/news/451148/indonesias-vice-president-holds-6-am-meeting-with-top-economists",
+      "publishedAt": "2026-12-23T05:00:15+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
+    },
     {
       "id": "f9063c7cef9484f0",
       "title": "Independent villages increase by 6,000 in two years: Minister",
@@ -303,66 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-21T19:33:48.289290+00:00"
-    },
-    {
-      "id": "82fcc4ecb0c72c7e",
-      "title": "Indonesia's IEU-CEPA ratification faster than in other countries: Govt",
-      "url": "https://en.antaranews.com/news/450953/indonesias-ieu-cepa-ratification-faster-than-in-other-countries-govt",
-      "publishedAt": "2026-12-21T11:49:03+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-21T19:33:48.289290+00:00"
-    },
-    {
-      "id": "1e7d2756cbe9bf7a",
-      "title": "Subsidized fuel access vital to improving fishermen welfare: Ministry",
-      "url": "https://en.antaranews.com/news/450950/subsidized-fuel-access-vital-to-improving-fishermen-welfare-ministry",
-      "publishedAt": "2026-12-21T11:47:28+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-21T19:33:48.289290+00:00"
-    },
-    {
-      "id": "6dfcd5d92c33ce0e",
-      "title": "RI Govt sets four strategies to accelerate Papua'sindustrial growth",
-      "url": "https://en.antaranews.com/news/450941/ri-govt-sets-four-strategies-to-accelerate-papuasindustrial-growth",
-      "publishedAt": "2026-12-21T10:20:34+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-21T19:33:48.289290+00:00"
-    },
-    {
-      "id": "5ac7ae2abd1135bf",
-      "title": "Pertamina's technology could boost oil output, cut imports: economist",
-      "url": "https://en.antaranews.com/news/450938/pertaminastechnology-could-boost-oil-output-cut-imports-economist",
-      "publishedAt": "2026-12-21T10:12:09+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-21T19:33:48.289290+00:00"
-    },
-    {
-      "id": "10f2709f7f79e32b",
-      "title": "KAI Yogyakarta runs eight extra trains for year-end holidays",
-      "url": "https://en.antaranews.com/news/450935/kai-yogyakarta-runs-eight-extra-trains-for-year-end-holidays",
-      "publishedAt": "2026-12-21T09:47:47+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-21T09:48:11.856119+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-23T01:42:54.942606+00:00",
+      "checkedAt": "2026-12-23T07:56:33.659304+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-23T01:42:54.942606+00:00",
+      "checkedAt": "2026-12-23T07:56:33.659304+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
