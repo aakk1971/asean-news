@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T15:43:50.384967+00:00",
-  "lastSuccessfulAt": "2026-12-23T15:43:50.384967+00:00",
+  "checkedAt": "2026-12-23T20:56:24.001511+00:00",
+  "lastSuccessfulAt": "2026-12-23T20:56:24.001511+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "a6dddb24ff2ffbea",
+      "title": "Indonesia says it is ready to meet EU deforestation rules for exports",
+      "url": "https://en.antaranews.com/news/451268/indonesia-says-it-is-ready-to-meet-eu-deforestation-rules-for-exports",
+      "publishedAt": "2026-12-23T15:56:16+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-23T20:56:24.001511+00:00"
+    },
     {
       "id": "3116ab21e262fa4a",
       "title": "Cameroon ready to offer incentives to investors: Envoy",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
-    },
-    {
-      "id": "6b9dcc8370a4ab5f",
-      "title": "Prabowo receives report on Mini RAS protein self-sufficiency plan",
-      "url": "https://en.antaranews.com/news/451010/prabowo-receives-report-on-mini-ras-protein-self-sufficiency-plan",
-      "publishedAt": "2026-12-22T05:18:43+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-23T15:43:50.384967+00:00",
+      "checkedAt": "2026-12-23T20:56:24.001511+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-23T15:43:50.384967+00:00",
+      "checkedAt": "2026-12-23T20:56:24.001511+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
