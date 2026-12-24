@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T07:50:32.807964+00:00",
-  "lastSuccessfulAt": "2026-12-24T07:50:32.807964+00:00",
-  "status": "ok",
+  "checkedAt": "2026-12-24T15:15:47.851379+00:00",
+  "lastSuccessfulAt": "2026-12-24T15:15:47.851379+00:00",
+  "status": "partial",
   "items": [
+    {
+      "id": "fc3cffa661297885",
+      "title": "Bali readies 180 EV chargers for 2026 Christmas, 2027 New Year rush",
+      "url": "https://en.antaranews.com/news/451367/bali-readies-180-ev-chargers-for-2026-christmas-2027-new-year-rush",
+      "publishedAt": "2026-12-24T10:37:59+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-24T15:15:47.851379+00:00"
+    },
     {
       "id": "8c348fbbf8b6f93b",
       "title": "MPR deputy speaker urges fairer distribution of holiday spending",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "2fb1a2bae94057f2",
-      "title": "Indonesia turns to domestic cassava output to ease tapioca prices",
-      "url": "https://en.antaranews.com/news/451058/indonesia-turns-to-domestic-cassava-output-to-ease-tapioca-prices",
-      "publishedAt": "2026-12-22T09:09:01+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-24T07:50:32.807964+00:00",
+      "checkedAt": "2026-12-24T15:15:47.851379+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-24T07:50:32.807964+00:00",
-      "ok": true,
-      "itemsFound": 0
+      "checkedAt": "2026-12-24T15:15:47.851379+00:00",
+      "ok": false,
+      "error": "ParseError: no element found: line 1, column 0"
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
