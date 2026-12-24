@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T01:22:39.989155+00:00",
-  "lastSuccessfulAt": "2026-12-24T01:22:39.989155+00:00",
-  "status": "partial",
+  "checkedAt": "2026-12-24T07:50:32.807964+00:00",
+  "lastSuccessfulAt": "2026-12-24T07:50:32.807964+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "8c348fbbf8b6f93b",
+      "title": "MPR deputy speaker urges fairer distribution of holiday spending",
+      "url": "https://en.antaranews.com/news/451337/mpr-deputy-speaker-urges-fairer-distribution-of-holiday-spending",
+      "publishedAt": "2026-12-24T07:04:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-24T07:50:32.807964+00:00"
+    },
+    {
+      "id": "8101a71e1d0aabda",
+      "title": "Bali's Nusa Dua offers visitors a range of year-end holiday activities",
+      "url": "https://en.antaranews.com/news/451316/balis-nusa-dua-offers-visitors-a-range-of-year-end-holiday-activities",
+      "publishedAt": "2026-12-24T05:50:33+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-24T07:50:32.807964+00:00"
+    },
+    {
+      "id": "c98380dcfd390263",
+      "title": "MSME empowerment builds quality tourism ecosystem: Deputy Minister",
+      "url": "https://en.antaranews.com/news/451289/msme-empowerment-builds-quality-tourism-ecosystem-deputy-minister",
+      "publishedAt": "2026-12-24T03:59:44+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-24T07:50:32.807964+00:00"
+    },
     {
       "id": "a6dddb24ff2ffbea",
       "title": "Indonesia says it is ready to meet EU deforestation rules for exports",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "1fbf1d5345353190",
-      "title": "Bali to launch battery-powered tram service by 2030: officials",
-      "url": "https://en.antaranews.com/news/451052/bali-to-launch-battery-powered-tram-service-by-2030-officials",
-      "publishedAt": "2026-12-22T08:18:06+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "154537e6c845c837",
-      "title": "Indonesia pilots e-certificates for live fish exports to EU",
-      "url": "https://en.antaranews.com/news/451028/indonesia-pilots-e-certificates-for-live-fish-exports-to-eu",
-      "publishedAt": "2026-12-22T06:10:56+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
-    },
-    {
-      "id": "e6e6aaf7bf720c4b",
-      "title": "Indonesia prepares exporters for fresh durian shipments to China",
-      "url": "https://en.antaranews.com/news/451016/indonesia-prepares-exporters-for-fresh-durian-shipments-to-china",
-      "publishedAt": "2026-12-22T05:55:59+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T08:18:50.748024+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-24T01:22:39.989155+00:00",
+      "checkedAt": "2026-12-24T07:50:32.807964+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-24T01:22:39.989155+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2026-12-24T07:50:32.807964+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
