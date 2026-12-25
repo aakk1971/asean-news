@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T07:37:16.348352+00:00",
-  "lastSuccessfulAt": "2026-12-25T07:37:16.348352+00:00",
+  "checkedAt": "2026-12-25T15:15:54.822626+00:00",
+  "lastSuccessfulAt": "2026-12-25T15:15:54.822626+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "b9a63e05e72826e2",
+      "title": "Transjakarta deploys free shuttles for BTS concertgoers",
+      "url": "https://en.antaranews.com/news/451469/transjakarta-deploys-free-shuttles-for-bts-concertgoers",
+      "publishedAt": "2026-12-25T13:03:00+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-25T15:15:54.822626+00:00"
+    },
+    {
+      "id": "9d8fcad671c423b8",
+      "title": "Indonesia prepares fast-track immigration service for BTS members",
+      "url": "https://en.antaranews.com/news/451454/indonesia-prepares-fast-track-immigration-service-for-bts-members",
+      "publishedAt": "2026-12-25T10:25:40+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-25T15:15:54.822626+00:00"
+    },
     {
       "id": "073c27929643d3e7",
       "title": "Java-Sumatra ferry passengers up 22.1 pct before Christmas: ASDP",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "79896d252e62f770",
-      "title": "Indonesia to gain duty-free access for frozen shrimp to EU via CEPA",
-      "url": "https://en.antaranews.com/news/451082/indonesia-to-gain-duty-free-access-for-frozen-shrimp-to-eu-via-cepa",
-      "publishedAt": "2026-12-22T12:30:10+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "10f72156eea24282",
-      "title": "Indonesia steps up oversight of meat, egg supplies for year-end",
-      "url": "https://en.antaranews.com/news/451073/indonesia-steps-up-oversight-of-meat-egg-supplies-for-year-end",
-      "publishedAt": "2026-12-22T10:39:42+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-25T07:37:16.348352+00:00",
+      "checkedAt": "2026-12-25T15:15:54.822626+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-25T07:37:16.348352+00:00",
+      "checkedAt": "2026-12-25T15:15:54.822626+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
