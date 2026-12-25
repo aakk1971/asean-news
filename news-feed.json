@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T00:54:53.736819+00:00",
-  "lastSuccessfulAt": "2026-12-25T00:54:53.736819+00:00",
+  "checkedAt": "2026-12-25T07:37:16.348352+00:00",
+  "lastSuccessfulAt": "2026-12-25T07:37:16.348352+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "073c27929643d3e7",
+      "title": "Java-Sumatra ferry passengers up 22.1 pct before Christmas: ASDP",
+      "url": "https://en.antaranews.com/news/451412/java-sumatra-ferry-passengers-up-221-pct-before-christmas-asdp",
+      "publishedAt": "2026-12-25T04:17:29+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-25T07:37:16.348352+00:00"
+    },
     {
       "id": "fc3cffa661297885",
       "title": "Bali readies 180 EV chargers for 2026 Christmas, 2027 New Year rush",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "d3df28b5be1b620f",
-      "title": "NTT targets 1,000 villages for 2027 economic development program",
-      "url": "https://en.antaranews.com/news/451064/ntt-targets-1000-villages-for-2027-economic-development-program",
-      "publishedAt": "2026-12-22T09:39:07+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-25T00:54:53.736819+00:00",
+      "checkedAt": "2026-12-25T07:37:16.348352+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-25T00:54:53.736819+00:00",
+      "checkedAt": "2026-12-25T07:37:16.348352+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
