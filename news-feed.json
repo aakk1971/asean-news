@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T15:15:54.822626+00:00",
-  "lastSuccessfulAt": "2026-12-25T15:15:54.822626+00:00",
+  "checkedAt": "2026-12-25T20:41:17.285156+00:00",
+  "lastSuccessfulAt": "2026-12-25T20:41:17.285156+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "133e6a19ee03772e",
+      "title": "Bali airport serves 474,000 passengers in first week of holiday",
+      "url": "https://en.antaranews.com/news/451484/bali-airport-serves-474000-passengers-in-first-week-of-holiday",
+      "publishedAt": "2026-12-25T16:50:37+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-25T20:41:17.285156+00:00"
+    },
     {
       "id": "b9a63e05e72826e2",
       "title": "Transjakarta deploys free shuttles for BTS concertgoers",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "f034217fe6c73ccd",
-      "title": "Indonesia's Danantara unit to vet coal, palm oil exports from 2027",
-      "url": "https://en.antaranews.com/news/451085/indonesias-danantara-unit-to-vet-coal-palm-oil-exports-from-2027",
-      "publishedAt": "2026-12-22T12:31:10+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-25T15:15:54.822626+00:00",
+      "checkedAt": "2026-12-25T20:41:17.285156+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-25T15:15:54.822626+00:00",
+      "checkedAt": "2026-12-25T20:41:17.285156+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
