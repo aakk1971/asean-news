@@ -1,9 +1,81 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T06:48:20.304269+00:00",
-  "lastSuccessfulAt": "2026-12-26T06:48:20.304269+00:00",
-  "status": "ok",
+  "checkedAt": "2026-12-26T13:49:30.331206+00:00",
+  "lastSuccessfulAt": "2026-12-26T13:49:30.331206+00:00",
+  "status": "partial",
   "items": [
+    {
+      "id": "31bc5356192947e0",
+      "title": "South Papua expands land transport access for public",
+      "url": "https://en.antaranews.com/news/451535/south-papua-expands-land-transport-access-for-public",
+      "publishedAt": "2026-12-26T13:09:30+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
+    },
+    {
+      "id": "1248946e681552b2",
+      "title": "Indonesia sends 3,500 transmigrants to 154 areas over two years",
+      "url": "https://en.antaranews.com/news/451532/indonesia-sends-3500-transmigrants-to-154-areas-over-two-years",
+      "publishedAt": "2026-12-26T11:56:29+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
+    },
+    {
+      "id": "aab4762d2db54a5c",
+      "title": "Economist projects continued FDI growth for Indonesia in 2027",
+      "url": "https://en.antaranews.com/news/451529/economist-projects-continued-fdi-growth-for-indonesia-in-2027",
+      "publishedAt": "2026-12-26T11:44:44+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
+    },
+    {
+      "id": "d08c4401e731d79e",
+      "title": "Muslim LifeFair 2026 targets some 29,000 visitors in Jakarta",
+      "url": "https://en.antaranews.com/news/451517/muslim-lifefair-2026-targets-some-29000-visitors-in-jakarta",
+      "publishedAt": "2026-12-26T10:32:13+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
+    },
+    {
+      "id": "e1e56acb61b1be2d",
+      "title": "BGN warns uncertified MBG kitchens face permanent closure",
+      "url": "https://en.antaranews.com/news/451508/bgn-warns-uncertified-mbg-kitchens-face-permanent-closure",
+      "publishedAt": "2026-12-26T08:36:22+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
+    },
+    {
+      "id": "96f50940e60b67b1",
+      "title": "Over 3,000 tourists visit Thousand Islands during Christmas holiday",
+      "url": "https://en.antaranews.com/news/451499/over-3000-tourists-visit-thousand-islands-during-christmas-holiday",
+      "publishedAt": "2026-12-26T07:02:08+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
+    },
     {
       "id": "aa5495dd390593f2",
       "title": "Indonesia approves US$9.06 billion Galang Batang SEZ expansion",
@@ -291,78 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
-    },
-    {
-      "id": "bc78953198d67bbc",
-      "title": "Indonesia eyes Papua's sago industry to create thousands of jobs",
-      "url": "https://en.antaranews.com/news/451154/indonesia-eyes-papuas-sago-industry-to-create-thousands-of-jobs",
-      "publishedAt": "2026-12-23T06:03:53+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
-    },
-    {
-      "id": "27516ae90bca55ce",
-      "title": "Indonesia's Vice President holds 6 a.m. meeting with top economists",
-      "url": "https://en.antaranews.com/news/451148/indonesias-vice-president-holds-6-am-meeting-with-top-economists",
-      "publishedAt": "2026-12-23T05:00:15+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
-    },
-    {
-      "id": "f9063c7cef9484f0",
-      "title": "Independent villages increase by 6,000 in two years: Minister",
-      "url": "https://en.antaranews.com/news/451118/independent-villages-increase-by-6000-in-two-years-minister",
-      "publishedAt": "2026-12-22T16:10:27+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T21:24:38.576306+00:00"
-    },
-    {
-      "id": "5a24b6020d98e8f2",
-      "title": "RI govt confirms sufficient tapioca flour supplies for two months",
-      "url": "https://en.antaranews.com/news/451112/ri-govt-confirms-sufficient-tapioca-flour-supplies-for-two-months",
-      "publishedAt": "2026-12-22T15:42:31+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "8fc54c18d3ab503e",
-      "title": "Indonesia aligns food rules ahead of EU trade pact implementation",
-      "url": "https://en.antaranews.com/news/451103/indonesia-aligns-food-rules-ahead-of-eu-trade-pact-implementation",
-      "publishedAt": "2026-12-22T14:29:12+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "1edf08ee8fffb911",
-      "title": "LPEI, ICD disburse US$30 million in sharia financing to MSMEs",
-      "url": "https://en.antaranews.com/news/451100/lpei-icd-disburse-us30-million-in-sharia-financing-to-msmes",
-      "publishedAt": "2026-12-22T14:28:14+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-26T06:48:20.304269+00:00",
+      "checkedAt": "2026-12-26T13:49:30.331206+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-26T06:48:20.304269+00:00",
-      "ok": true,
-      "itemsFound": 0
+      "checkedAt": "2026-12-26T13:49:30.331206+00:00",
+      "ok": false,
+      "error": "ParseError: no element found: line 1, column 0"
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
