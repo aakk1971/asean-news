@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T13:49:30.331206+00:00",
-  "lastSuccessfulAt": "2026-12-26T13:49:30.331206+00:00",
-  "status": "partial",
+  "checkedAt": "2026-12-26T18:30:43.157648+00:00",
+  "lastSuccessfulAt": "2026-12-26T18:30:43.157648+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "621dacc3c1344d93",
+      "title": "President Prabowo hosts economics academics at Hambalang residence",
+      "url": "https://en.antaranews.com/news/451547/president-prabowo-hosts-economics-academics-at-hambalang-residence",
+      "publishedAt": "2026-12-26T16:29:08+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T18:30:43.157648+00:00"
+    },
+    {
+      "id": "ad17a1444d6f8b0f",
+      "title": "Some 1.22 million vehicles leave Jakarta up to Christmas Eve",
+      "url": "https://en.antaranews.com/news/451544/some-122-million-vehicles-leave-jakarta-up-to-christmas-eve",
+      "publishedAt": "2026-12-26T16:26:14+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T18:30:43.157648+00:00"
+    },
     {
       "id": "31bc5356192947e0",
       "title": "South Papua expands land transport access for public",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
-    },
-    {
-      "id": "98653605a6185922",
-      "title": "Indonesia records US$9.65 bln creative economy investments in 2026",
-      "url": "https://en.antaranews.com/news/451169/indonesia-records-us965-bln-creative-economy-investments-in-2026",
-      "publishedAt": "2026-12-23T06:47:10+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
-    },
-    {
-      "id": "4ba4b21718fee0ad",
-      "title": "Indonesia eyes 1,000 productivity experts to boost business efficiency",
-      "url": "https://en.antaranews.com/news/451157/indonesia-eyes-1000-productivity-experts-to-boost-business-efficiency",
-      "publishedAt": "2026-12-23T06:36:44+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-26T13:49:30.331206+00:00",
+      "checkedAt": "2026-12-26T18:30:43.157648+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-26T13:49:30.331206+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2026-12-26T18:30:43.157648+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
