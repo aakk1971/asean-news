@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T00:41:10.076111+00:00",
-  "lastSuccessfulAt": "2026-12-26T00:41:10.076111+00:00",
-  "status": "partial",
+  "checkedAt": "2026-12-26T06:48:20.304269+00:00",
+  "lastSuccessfulAt": "2026-12-26T06:48:20.304269+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "aa5495dd390593f2",
+      "title": "Indonesia approves US$9.06 billion Galang Batang SEZ expansion",
+      "url": "https://en.antaranews.com/news/451496/indonesia-approves-us906-billion-galang-batang-sez-expansion",
+      "publishedAt": "2026-12-26T06:16:46+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T06:48:20.304269+00:00"
+    },
+    {
+      "id": "fe27ab4a46fc6472",
+      "title": "Indonesia approves zero export levy for palm oil shipments to EU",
+      "url": "https://en.antaranews.com/news/451490/indonesia-approves-zero-export-levy-for-palm-oil-shipments-to-eu",
+      "publishedAt": "2026-12-26T04:34:09+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-26T06:48:20.304269+00:00"
+    },
     {
       "id": "133e6a19ee03772e",
       "title": "Bali airport serves 474,000 passengers in first week of holiday",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "0c324052a7071ab6",
-      "title": "Indonesia-US trade deal offers export growth opportunities: Kadin",
-      "url": "https://en.antaranews.com/news/451094/indonesia-us-trade-deal-offers-export-growth-opportunities-kadin",
-      "publishedAt": "2026-12-22T13:47:39+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
-    },
-    {
-      "id": "aa58277bf213fa9c",
-      "title": "Indonesia promotes GI-based ecotourism, conservation in Dieng",
-      "url": "https://en.antaranews.com/news/451088/indonesia-promotes-gi-based-ecotourism-conservation-in-dieng",
-      "publishedAt": "2026-12-22T13:05:49+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-22T15:58:59.194661+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-26T00:41:10.076111+00:00",
+      "checkedAt": "2026-12-26T06:48:20.304269+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-26T00:41:10.076111+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2026-12-26T06:48:20.304269+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
