@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T01:53:03.785431+00:00",
-  "lastSuccessfulAt": "2026-12-27T01:53:03.785431+00:00",
+  "checkedAt": "2026-12-27T08:42:20.979647+00:00",
+  "lastSuccessfulAt": "2026-12-27T08:42:20.979647+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "60e69fcd76ccb41b",
+      "title": "Indonesia secures 70 radio frequencies for BTS Jakarta concert",
+      "url": "https://en.antaranews.com/news/451568/indonesia-secures-70-radio-frequencies-for-bts-jakarta-concert",
+      "publishedAt": "2026-12-27T07:22:42+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-27T08:42:20.979647+00:00"
+    },
     {
       "id": "621dacc3c1344d93",
       "title": "President Prabowo hosts economics academics at Hambalang residence",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-23T15:43:50.384967+00:00"
-    },
-    {
-      "id": "5f3b5f84135fe5ad",
-      "title": "Indonesia's airports expect 623,000 travelers at holiday peak",
-      "url": "https://en.antaranews.com/news/451196/indonesias-airports-expect-623000-travelers-at-holiday-peak",
-      "publishedAt": "2026-12-23T07:43:28+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T07:56:33.659304+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-27T01:53:03.785431+00:00",
+      "checkedAt": "2026-12-27T08:42:20.979647+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-27T01:53:03.785431+00:00",
+      "checkedAt": "2026-12-27T08:42:20.979647+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
