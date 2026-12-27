@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T15:44:48.226707+00:00",
-  "lastSuccessfulAt": "2026-12-27T15:44:48.226707+00:00",
+  "checkedAt": "2026-12-27T20:12:54.358255+00:00",
+  "lastSuccessfulAt": "2026-12-27T20:12:54.358255+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "0935ed853a4a688e",
+      "title": "East Kalimantan finalizes modern agriculture expansion for 2027 season",
+      "url": "https://en.antaranews.com/news/451664/east-kalimantan-finalizes-modern-agriculture-expansion-for-2027-season",
+      "publishedAt": "2026-12-27T19:19:45+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-27T20:12:54.358255+00:00"
+    },
     {
       "id": "7bf2d1d0dd9eb13b",
       "title": "Pelni carries 326,594 passengers during holiday period",
@@ -351,18 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-23T15:43:50.384967+00:00"
-    },
-    {
-      "id": "d41c474d5561050a",
-      "title": "Indonesia eyes OECD membership to escape middle-income trap: Gov't",
-      "url": "https://en.antaranews.com/news/451217/indonesia-eyes-oecd-membership-to-escape-middle-income-trap-govt",
-      "publishedAt": "2026-12-23T08:22:59+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T15:43:50.384967+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-27T15:44:48.226707+00:00",
+      "checkedAt": "2026-12-27T20:12:54.358255+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-27T15:44:48.226707+00:00",
+      "checkedAt": "2026-12-27T20:12:54.358255+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
