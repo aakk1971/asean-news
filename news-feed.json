@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T00:03:10.584372+00:00",
-  "lastSuccessfulAt": "2026-12-28T00:03:10.584372+00:00",
+  "checkedAt": "2026-12-28T06:08:06.162402+00:00",
+  "lastSuccessfulAt": "2026-12-28T06:08:06.162402+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "297dc8f3954c9418",
+      "title": "Denpasar unveils bemo monument to revive public transport memories",
+      "url": "https://en.antaranews.com/news/451673/denpasar-unveils-bemo-monument-to-revive-public-transport-memories",
+      "publishedAt": "2026-12-28T05:54:46+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-28T06:08:06.162402+00:00"
+    },
+    {
+      "id": "e0ff721001afb88c",
+      "title": "VP chairs meeting on investment acceleration, regulations",
+      "url": "https://en.antaranews.com/news/451667/vp-chairs-meeting-on-investment-acceleration-regulations",
+      "publishedAt": "2026-12-28T03:54:05+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-28T06:08:06.162402+00:00"
+    },
     {
       "id": "0935ed853a4a688e",
       "title": "East Kalimantan finalizes modern agriculture expansion for 2027 season",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-23T15:43:50.384967+00:00"
-    },
-    {
-      "id": "ae3d66983e5edfc3",
-      "title": "Indonesia records 3.99 percent fisheries GDP growth in Q3 2026",
-      "url": "https://en.antaranews.com/news/451229/indonesia-records-399-percent-fisheries-gdp-growth-in-q3-2026",
-      "publishedAt": "2026-12-23T09:19:08+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T15:43:50.384967+00:00"
-    },
-    {
-      "id": "5a6e578b61a143be",
-      "title": "Indonesia considers using seized illegal clothing as power plant fuel",
-      "url": "https://en.antaranews.com/news/451223/indonesia-considers-using-seized-illegal-clothing-as-power-plant-fuel",
-      "publishedAt": "2026-12-23T09:03:44+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-23T15:43:50.384967+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-28T00:03:10.584372+00:00",
+      "checkedAt": "2026-12-28T06:08:06.162402+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-28T00:03:10.584372+00:00",
+      "checkedAt": "2026-12-28T06:08:06.162402+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
