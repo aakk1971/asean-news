@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T01:01:34.369649+00:00",
-  "lastSuccessfulAt": "2026-12-29T01:01:34.369649+00:00",
-  "status": "ok",
+  "checkedAt": "2026-12-29T08:13:08.460092+00:00",
+  "lastSuccessfulAt": "2026-12-29T08:13:08.460092+00:00",
+  "status": "partial",
   "items": [
+    {
+      "id": "1fa649d919ff2d2f",
+      "title": "OJK steps up readiness for cyberattack risks in financial sector",
+      "url": "https://en.antaranews.com/news/451817/ojk-steps-up-readiness-for-cyberattack-risks-in-financial-sector",
+      "publishedAt": "2026-12-29T06:55:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T08:13:08.460092+00:00"
+    },
+    {
+      "id": "1fc9a6f809a9e5de",
+      "title": "Food prices under control, stocks secure through Eid: Zulhas",
+      "url": "https://en.antaranews.com/news/451814/food-prices-under-control-stocks-secure-through-eid-zulhas",
+      "publishedAt": "2026-12-29T05:53:40+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T08:13:08.460092+00:00"
+    },
     {
       "id": "7e3a49f8d7608465",
       "title": "BRIN plastic waste to fuel technology reaches 90 locations",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-25T15:15:54.822626+00:00"
-    },
-    {
-      "id": "9d8fcad671c423b8",
-      "title": "Indonesia prepares fast-track immigration service for BTS members",
-      "url": "https://en.antaranews.com/news/451454/indonesia-prepares-fast-track-immigration-service-for-bts-members",
-      "publishedAt": "2026-12-25T10:25:40+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-25T15:15:54.822626+00:00"
-    },
-    {
-      "id": "073c27929643d3e7",
-      "title": "Java-Sumatra ferry passengers up 22.1 pct before Christmas: ASDP",
-      "url": "https://en.antaranews.com/news/451412/java-sumatra-ferry-passengers-up-221-pct-before-christmas-asdp",
-      "publishedAt": "2026-12-25T04:17:29+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-25T07:37:16.348352+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-29T01:01:34.369649+00:00",
+      "checkedAt": "2026-12-29T08:13:08.460092+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-29T01:01:34.369649+00:00",
-      "ok": true,
-      "itemsFound": 0
+      "checkedAt": "2026-12-29T08:13:08.460092+00:00",
+      "ok": false,
+      "error": "ParseError: no element found: line 1, column 0"
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
