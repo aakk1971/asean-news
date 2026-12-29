@@ -1,9 +1,117 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T08:13:08.460092+00:00",
-  "lastSuccessfulAt": "2026-12-29T08:13:08.460092+00:00",
-  "status": "partial",
+  "checkedAt": "2026-12-29T16:38:39.888664+00:00",
+  "lastSuccessfulAt": "2026-12-29T16:38:39.888664+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "ceee4bfaed2ed609",
+      "title": "Ministry pushes halal assurance to boost industrial products' value",
+      "url": "https://en.antaranews.com/news/451940/ministry-pushes-halal-assurance-to-boost-industrial-products-value",
+      "publishedAt": "2026-12-29T16:08:43+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "989975454556bad2",
+      "title": "Govt provides Rp9.89 bln for salt business development in East Aceh",
+      "url": "https://en.antaranews.com/news/451937/govt-provides-rp989-bln-for-salt-business-development-in-east-aceh",
+      "publishedAt": "2026-12-29T14:59:27+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "1c5b4778feb20d9c",
+      "title": "Govt plans to use Papua's sago for E20 biofuel production",
+      "url": "https://en.antaranews.com/news/451916/govt-plans-to-use-papuas-sago-for-e20-biofuel-production",
+      "publishedAt": "2026-12-29T12:29:21+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "3533425ceef1cc57",
+      "title": "Minister proposes district wholesale hubs to expand food access",
+      "url": "https://en.antaranews.com/news/451907/minister-proposes-district-wholesale-hubs-to-expand-food-access",
+      "publishedAt": "2026-12-29T11:01:29+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "3f8a06f9d3573950",
+      "title": "Indonesia to provide housing subsidies for middle class in 2027",
+      "url": "https://en.antaranews.com/news/451904/indonesia-to-provide-housing-subsidies-for-middle-class-in-2027",
+      "publishedAt": "2026-12-29T10:58:16+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "1a4380c3224fd3dd",
+      "title": "Airlangga says no talks on Pertalite price hike for January 2027",
+      "url": "https://en.antaranews.com/news/451901/airlangga-says-no-talks-on-pertalite-price-hike-for-january-2027",
+      "publishedAt": "2026-12-29T10:55:07+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "60351d7cf447fd2c",
+      "title": "Indonesia assures energy supply ahead of 2027 New Year celebrations",
+      "url": "https://en.antaranews.com/news/451895/indonesia-assures-energy-supply-ahead-of-2027-new-year-celebrations",
+      "publishedAt": "2026-12-29T10:16:53+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "8b1aa8db732a0470",
+      "title": "Indonesia sets new formula for additional mining revenue levies",
+      "url": "https://en.antaranews.com/news/451889/indonesia-sets-new-formula-for-additional-mining-revenue-levies",
+      "publishedAt": "2026-12-29T10:00:50+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
+    {
+      "id": "d32c92fdc2921d9b",
+      "title": "Kalimantan's longest bridge reaches 40 percent progress",
+      "url": "https://en.antaranews.com/news/451862/kalimantans-longest-bridge-reaches-40-percent-progress",
+      "publishedAt": "2026-12-29T08:41:58+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
+    },
     {
       "id": "1fa649d919ff2d2f",
       "title": "OJK steps up readiness for cyberattack risks in financial sector",
@@ -255,114 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
-    },
-    {
-      "id": "1248946e681552b2",
-      "title": "Indonesia sends 3,500 transmigrants to 154 areas over two years",
-      "url": "https://en.antaranews.com/news/451532/indonesia-sends-3500-transmigrants-to-154-areas-over-two-years",
-      "publishedAt": "2026-12-26T11:56:29+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
-    },
-    {
-      "id": "aab4762d2db54a5c",
-      "title": "Economist projects continued FDI growth for Indonesia in 2027",
-      "url": "https://en.antaranews.com/news/451529/economist-projects-continued-fdi-growth-for-indonesia-in-2027",
-      "publishedAt": "2026-12-26T11:44:44+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
-    },
-    {
-      "id": "d08c4401e731d79e",
-      "title": "Muslim LifeFair 2026 targets some 29,000 visitors in Jakarta",
-      "url": "https://en.antaranews.com/news/451517/muslim-lifefair-2026-targets-some-29000-visitors-in-jakarta",
-      "publishedAt": "2026-12-26T10:32:13+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
-    },
-    {
-      "id": "e1e56acb61b1be2d",
-      "title": "BGN warns uncertified MBG kitchens face permanent closure",
-      "url": "https://en.antaranews.com/news/451508/bgn-warns-uncertified-mbg-kitchens-face-permanent-closure",
-      "publishedAt": "2026-12-26T08:36:22+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
-    },
-    {
-      "id": "96f50940e60b67b1",
-      "title": "Over 3,000 tourists visit Thousand Islands during Christmas holiday",
-      "url": "https://en.antaranews.com/news/451499/over-3000-tourists-visit-thousand-islands-during-christmas-holiday",
-      "publishedAt": "2026-12-26T07:02:08+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
-    },
-    {
-      "id": "aa5495dd390593f2",
-      "title": "Indonesia approves US$9.06 billion Galang Batang SEZ expansion",
-      "url": "https://en.antaranews.com/news/451496/indonesia-approves-us906-billion-galang-batang-sez-expansion",
-      "publishedAt": "2026-12-26T06:16:46+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T06:48:20.304269+00:00"
-    },
-    {
-      "id": "fe27ab4a46fc6472",
-      "title": "Indonesia approves zero export levy for palm oil shipments to EU",
-      "url": "https://en.antaranews.com/news/451490/indonesia-approves-zero-export-levy-for-palm-oil-shipments-to-eu",
-      "publishedAt": "2026-12-26T04:34:09+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T06:48:20.304269+00:00"
-    },
-    {
-      "id": "133e6a19ee03772e",
-      "title": "Bali airport serves 474,000 passengers in first week of holiday",
-      "url": "https://en.antaranews.com/news/451484/bali-airport-serves-474000-passengers-in-first-week-of-holiday",
-      "publishedAt": "2026-12-25T16:50:37+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-25T20:41:17.285156+00:00"
-    },
-    {
-      "id": "b9a63e05e72826e2",
-      "title": "Transjakarta deploys free shuttles for BTS concertgoers",
-      "url": "https://en.antaranews.com/news/451469/transjakarta-deploys-free-shuttles-for-bts-concertgoers",
-      "publishedAt": "2026-12-25T13:03:00+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-25T15:15:54.822626+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-29T08:13:08.460092+00:00",
+      "checkedAt": "2026-12-29T16:38:39.888664+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-29T08:13:08.460092+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2026-12-29T16:38:39.888664+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
