@@ -1,21 +1,9 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T18:01:19.860454+00:00",
-  "lastSuccessfulAt": "2026-12-30T18:01:19.860454+00:00",
+  "checkedAt": "2026-12-30T23:30:49.825762+00:00",
+  "lastSuccessfulAt": "2026-12-30T23:30:49.825762+00:00",
   "status": "partial",
   "items": [
-    {
-      "id": "184e8d18a6e5aa84",
-      "title": "Stepping up stabilizing Indonesian rupiah amid global volatile",
-      "url": "https://en.antaranews.com/news/452093/stepping-up-stabilizing-indonesian-rupiah-amid-global-volatile",
-      "publishedAt": "2026-12-30T17:10:42+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
     {
       "id": "5745e5debd9618e5",
       "title": "Papua's sago industry to put local SMEs at the center: official",
@@ -363,6 +351,18 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-28T16:59:05.618057+00:00"
+    },
+    {
+      "id": "2423ae25eed49408",
+      "title": "Indonesia projects over $5.4 billion in year-end holiday turnover",
+      "url": "https://en.antaranews.com/news/451754/indonesia-projects-over-54-billion-in-year-end-holiday-turnover",
+      "publishedAt": "2026-12-28T13:26:11+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-30T23:30:49.825762+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-30T18:01:19.860454+00:00",
+      "checkedAt": "2026-12-30T23:30:49.825762+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-30T18:01:19.860454+00:00",
+      "checkedAt": "2026-12-30T23:30:49.825762+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
