@@ -1,9 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T22:29:04.432059+00:00",
-  "lastSuccessfulAt": "2026-12-29T22:29:04.432059+00:00",
+  "checkedAt": "2026-12-30T02:58:27.324105+00:00",
+  "lastSuccessfulAt": "2026-12-30T02:58:27.324105+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "eb9a6a6b7b2295b8",
+      "title": "LRT Jakarta ridership rises 58 percent in 2026",
+      "url": "https://en.antaranews.com/news/451967/lrt-jakarta-ridership-rises-58-percent-in-2026",
+      "publishedAt": "2026-12-30T02:51:21+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-30T02:58:27.324105+00:00"
+    },
+    {
+      "id": "3bc6178cfb73aa02",
+      "title": "Jakpro targets 2027 start for Jakarta LRT extension",
+      "url": "https://en.antaranews.com/news/451955/jakpro-targets-2027-start-for-jakarta-lrt-extension",
+      "publishedAt": "2026-12-30T02:29:29+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-30T02:58:27.324105+00:00"
+    },
     {
       "id": "ceee4bfaed2ed609",
       "title": "Ministry pushes halal assurance to boost industrial products' value",
@@ -339,30 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-26T18:30:43.157648+00:00"
-    },
-    {
-      "id": "ad17a1444d6f8b0f",
-      "title": "Some 1.22 million vehicles leave Jakarta up to Christmas Eve",
-      "url": "https://en.antaranews.com/news/451544/some-122-million-vehicles-leave-jakarta-up-to-christmas-eve",
-      "publishedAt": "2026-12-26T16:26:14+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T18:30:43.157648+00:00"
-    },
-    {
-      "id": "31bc5356192947e0",
-      "title": "South Papua expands land transport access for public",
-      "url": "https://en.antaranews.com/news/451535/south-papua-expands-land-transport-access-for-public",
-      "publishedAt": "2026-12-26T13:09:30+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-26T13:49:30.331206+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-29T22:29:04.432059+00:00",
+      "checkedAt": "2026-12-30T02:58:27.324105+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-29T22:29:04.432059+00:00",
+      "checkedAt": "2026-12-30T02:58:27.324105+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
