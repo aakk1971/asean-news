@@ -1,9 +1,45 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T11:50:30.488453+00:00",
-  "lastSuccessfulAt": "2026-12-31T11:50:30.488453+00:00",
+  "checkedAt": "2026-12-31T19:15:18.060209+00:00",
+  "lastSuccessfulAt": "2026-12-31T19:15:18.060209+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "de6555e68ed8cae8",
+      "title": "Indonesia prepares new economic policies for January 1 rollout",
+      "url": "https://en.antaranews.com/news/452259/indonesia-prepares-new-economic-policies-for-january-1-rollout",
+      "publishedAt": "2026-12-31T16:36:58+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T19:15:18.060209+00:00"
+    },
+    {
+      "id": "ca776490db6e7804",
+      "title": "From research funding to chip design: Indonesia's 2026 progress",
+      "url": "https://en.antaranews.com/news/452243/from-research-funding-to-chip-design-indonesias-2026-progress",
+      "publishedAt": "2026-12-31T13:12:10+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T19:15:18.060209+00:00"
+    },
+    {
+      "id": "4841f6b5203c621f",
+      "title": "Trade ministry simplifies exporters registration for IEU-CEPA",
+      "url": "https://en.antaranews.com/news/452239/trade-ministry-simplifies-exporters-registration-for-ieu-cepa",
+      "publishedAt": "2026-12-31T11:53:42+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T19:15:18.060209+00:00"
+    },
     {
       "id": "6e07a99555782abd",
       "title": "Indonesia's manufacturing sector enters 2027 with high optimism",
@@ -327,42 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "3533425ceef1cc57",
-      "title": "Minister proposes district wholesale hubs to expand food access",
-      "url": "https://en.antaranews.com/news/451907/minister-proposes-district-wholesale-hubs-to-expand-food-access",
-      "publishedAt": "2026-12-29T11:01:29+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "3f8a06f9d3573950",
-      "title": "Indonesia to provide housing subsidies for middle class in 2027",
-      "url": "https://en.antaranews.com/news/451904/indonesia-to-provide-housing-subsidies-for-middle-class-in-2027",
-      "publishedAt": "2026-12-29T10:58:16+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "1a4380c3224fd3dd",
-      "title": "Airlangga says no talks on Pertalite price hike for January 2027",
-      "url": "https://en.antaranews.com/news/451901/airlangga-says-no-talks-on-pertalite-price-hike-for-january-2027",
-      "publishedAt": "2026-12-29T10:55:07+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-31T11:50:30.488453+00:00",
+      "checkedAt": "2026-12-31T19:15:18.060209+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-31T11:50:30.488453+00:00",
+      "checkedAt": "2026-12-31T19:15:18.060209+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
