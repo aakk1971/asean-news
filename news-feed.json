@@ -1,9 +1,69 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T03:51:38.108223+00:00",
-  "lastSuccessfulAt": "2026-12-31T03:51:38.108223+00:00",
+  "checkedAt": "2026-12-31T11:50:30.488453+00:00",
+  "lastSuccessfulAt": "2026-12-31T11:50:30.488453+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "6e07a99555782abd",
+      "title": "Indonesia's manufacturing sector enters 2027 with high optimism",
+      "url": "https://en.antaranews.com/news/452235/indonesias-manufacturing-sector-enters-2027-with-high-optimism",
+      "publishedAt": "2026-12-31T11:19:13+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T11:50:30.488453+00:00"
+    },
+    {
+      "id": "dbf143f6aeb09847",
+      "title": "Middle-class housing subsidy optimizes FLPP scheme: Ministry",
+      "url": "https://en.antaranews.com/news/452213/middle-class-housing-subsidy-optimizes-flpp-scheme-ministry",
+      "publishedAt": "2026-12-31T09:59:48+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T11:50:30.488453+00:00"
+    },
+    {
+      "id": "d3ca3e2b1424789f",
+      "title": "Indonesia sets Rp376 trillion investment target for Kendal SEZ by 2029",
+      "url": "https://en.antaranews.com/news/452199/indonesia-sets-rp376-trillion-investment-target-for-kendal-sez-by-2029",
+      "publishedAt": "2026-12-31T09:42:03+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T11:50:30.488453+00:00"
+    },
+    {
+      "id": "4b16c1683f62e3fc",
+      "title": "No tapioca, cassava imports allocated for 2027, minister says",
+      "url": "https://en.antaranews.com/news/452195/no-tapioca-cassava-imports-allocated-for-2027-minister-says",
+      "publishedAt": "2026-12-31T09:34:38+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T11:50:30.488453+00:00"
+    },
+    {
+      "id": "a0db2e0ca5a33110",
+      "title": "Downstreaming raises added value of Indonesia's exports in 2026: BPS",
+      "url": "https://en.antaranews.com/news/452191/downstreaming-raises-added-value-of-indonesias-exports-in-2026-bps",
+      "publishedAt": "2026-12-31T09:31:35+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T11:50:30.488453+00:00"
+    },
     {
       "id": "2922699d9cfb0d95",
       "title": "Indonesia's state firms back push to speed investment",
@@ -303,66 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "60351d7cf447fd2c",
-      "title": "Indonesia assures energy supply ahead of 2027 New Year celebrations",
-      "url": "https://en.antaranews.com/news/451895/indonesia-assures-energy-supply-ahead-of-2027-new-year-celebrations",
-      "publishedAt": "2026-12-29T10:16:53+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "8b1aa8db732a0470",
-      "title": "Indonesia sets new formula for additional mining revenue levies",
-      "url": "https://en.antaranews.com/news/451889/indonesia-sets-new-formula-for-additional-mining-revenue-levies",
-      "publishedAt": "2026-12-29T10:00:50+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "d32c92fdc2921d9b",
-      "title": "Kalimantan's longest bridge reaches 40 percent progress",
-      "url": "https://en.antaranews.com/news/451862/kalimantans-longest-bridge-reaches-40-percent-progress",
-      "publishedAt": "2026-12-29T08:41:58+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "1fa649d919ff2d2f",
-      "title": "OJK steps up readiness for cyberattack risks in financial sector",
-      "url": "https://en.antaranews.com/news/451817/ojk-steps-up-readiness-for-cyberattack-risks-in-financial-sector",
-      "publishedAt": "2026-12-29T06:55:53+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T08:13:08.460092+00:00"
-    },
-    {
-      "id": "1fc9a6f809a9e5de",
-      "title": "Food prices under control, stocks secure through Eid: Zulhas",
-      "url": "https://en.antaranews.com/news/451814/food-prices-under-control-stocks-secure-through-eid-zulhas",
-      "publishedAt": "2026-12-29T05:53:40+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T08:13:08.460092+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-31T03:51:38.108223+00:00",
+      "checkedAt": "2026-12-31T11:50:30.488453+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-31T03:51:38.108223+00:00",
+      "checkedAt": "2026-12-31T11:50:30.488453+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
