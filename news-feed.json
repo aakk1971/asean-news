@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T23:30:49.825762+00:00",
-  "lastSuccessfulAt": "2026-12-30T23:30:49.825762+00:00",
+  "checkedAt": "2026-12-31T03:51:38.108223+00:00",
+  "lastSuccessfulAt": "2026-12-31T03:51:38.108223+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "2922699d9cfb0d95",
+      "title": "Indonesia's state firms back push to speed investment",
+      "url": "https://en.antaranews.com/news/452117/indonesias-state-firms-back-push-to-speed-investment",
+      "publishedAt": "2026-12-31T02:29:48+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T03:51:38.108223+00:00"
+    },
+    {
+      "id": "08aaf098aeb4d24b",
+      "title": "Indonesia keeps subsidized fuel prices steady through 2026",
+      "url": "https://en.antaranews.com/news/452114/indonesia-keeps-subsidized-fuel-prices-steady-through-2026",
+      "publishedAt": "2026-12-31T02:27:22+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T03:51:38.108223+00:00"
+    },
+    {
+      "id": "22c07b3d4bd5b80d",
+      "title": "Energy supplies secure for New Year holiday: Indonesian govt",
+      "url": "https://en.antaranews.com/news/452105/energy-supplies-secure-for-new-year-holiday-indonesian-govt",
+      "publishedAt": "2026-12-31T02:21:54+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T03:51:38.108223+00:00"
+    },
+    {
+      "id": "7df1d7745d45c300",
+      "title": "B50, solar power plant mark 2026 major energy transition: Bahlil",
+      "url": "https://en.antaranews.com/news/452099/b50-solar-power-plant-mark-2026-major-energy-transition-bahlil",
+      "publishedAt": "2026-12-31T02:06:56+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2026-12-31T03:51:38.108223+00:00"
+    },
     {
       "id": "5745e5debd9618e5",
       "title": "Papua's sago industry to put local SMEs at the center: official",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-29T08:13:08.460092+00:00"
-    },
-    {
-      "id": "7e3a49f8d7608465",
-      "title": "BRIN plastic waste to fuel technology reaches 90 locations",
-      "url": "https://en.antaranews.com/news/451781/brin-plastic-waste-to-fuel-technology-reaches-90-locations",
-      "publishedAt": "2026-12-28T14:53:37+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-28T16:59:05.618057+00:00"
-    },
-    {
-      "id": "32c6e931013a7327",
-      "title": "Prabowo says mineral, coal revenue tops target; vows graft crackdown",
-      "url": "https://en.antaranews.com/news/451778/prabowo-says-mineral-coal-revenue-tops-target-vows-graft-crackdown",
-      "publishedAt": "2026-12-28T14:48:39+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-28T16:59:05.618057+00:00"
-    },
-    {
-      "id": "b304e6bfab967f41",
-      "title": "Govt ensures smooth Christmas, New Year ferry services",
-      "url": "https://en.antaranews.com/news/451775/govt-ensures-smooth-christmas-new-year-ferry-services",
-      "publishedAt": "2026-12-28T14:43:23+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-28T16:59:05.618057+00:00"
-    },
-    {
-      "id": "2423ae25eed49408",
-      "title": "Indonesia projects over $5.4 billion in year-end holiday turnover",
-      "url": "https://en.antaranews.com/news/451754/indonesia-projects-over-54-billion-in-year-end-holiday-turnover",
-      "publishedAt": "2026-12-28T13:26:11+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T23:30:49.825762+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2026-12-30T23:30:49.825762+00:00",
+      "checkedAt": "2026-12-31T03:51:38.108223+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2026-12-30T23:30:49.825762+00:00",
+      "checkedAt": "2026-12-31T03:51:38.108223+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
