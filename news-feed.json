@@ -1,9 +1,69 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T07:44:31.260366+00:00",
-  "lastSuccessfulAt": "2027-01-01T07:44:31.260366+00:00",
+  "checkedAt": "2027-01-01T16:08:44.732051+00:00",
+  "lastSuccessfulAt": "2027-01-01T16:08:44.732051+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "768b533b49fd16e7",
+      "title": "Indonesia-Romania trade surges 152 percent to US$647.3 million in 2026",
+      "url": "https://en.antaranews.com/news/452359/indonesia-romania-trade-surges-152-percent-to-us6473-million-in-2026",
+      "publishedAt": "2027-01-01T13:02:47+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T16:08:44.732051+00:00"
+    },
+    {
+      "id": "cc5d058fbc637075",
+      "title": "South Kalimantan distributes thousands of avocado, longan seedlings",
+      "url": "https://en.antaranews.com/news/452355/south-kalimantan-distributes-thousands-of-avocado-longan-seedlings",
+      "publishedAt": "2027-01-01T12:10:47+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T16:08:44.732051+00:00"
+    },
+    {
+      "id": "498e4f0b179542ab",
+      "title": "Indonesia advances four mining projects to cut raw material imports",
+      "url": "https://en.antaranews.com/news/452351/indonesia-advances-four-mining-projects-to-cut-raw-material-imports",
+      "publishedAt": "2027-01-01T12:00:21+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T16:08:44.732051+00:00"
+    },
+    {
+      "id": "c158cf417bad9ace",
+      "title": "Indonesia launches NADI with 58,000-ton coal shipment to Bangladesh",
+      "url": "https://en.antaranews.com/news/452331/indonesia-launches-nadi-with-58000-ton-coal-shipment-to-bangladesh",
+      "publishedAt": "2027-01-01T10:23:39+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T16:08:44.732051+00:00"
+    },
+    {
+      "id": "209973cb6d689d9c",
+      "title": "Public transport users reach 16.86 million during Christmas holidays",
+      "url": "https://en.antaranews.com/news/452319/public-transport-users-reach-1686-million-during-christmas-holidays",
+      "publishedAt": "2027-01-01T07:58:22+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T16:08:44.732051+00:00"
+    },
     {
       "id": "dc8d177f5b32c045",
       "title": "Indonesia eyes garlic self-sufficiency as 2026 output hits 30,350 tons",
@@ -17,16 +77,16 @@
       "firstSeenAt": "2027-01-01T07:44:31.260366+00:00"
     },
     {
-      "id": "1a6e63f84ac83dad",
-      "title": "Soekarno-Hatta serves 2.27 million passengers over yaer-end period",
-      "url": "https://en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-yaer-end-period",
+      "id": "00228f4e13b546b0",
+      "title": "Soekarno-Hatta serves 2.27 million passengers over year-end period",
+      "url": "https://en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-year-end-period",
       "publishedAt": "2027-01-01T07:06:22+00:00",
       "sourceId": "antara-business",
       "sourceName": "ANTARA Business & Investment",
       "country": "Indonesia",
       "language": "en",
       "status": "source-headline",
-      "firstSeenAt": "2027-01-01T07:44:31.260366+00:00"
+      "firstSeenAt": "2027-01-01T16:08:44.732051+00:00"
     },
     {
       "id": "87d5ef8c07a6fc07",
@@ -303,66 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "e8147047455befe9",
-      "title": "Indonesia weighs prices of subsidized fuels amid fiscal capacity",
-      "url": "https://en.antaranews.com/news/452021/indonesia-weighs-prices-of-subsidized-fuels-amid-fiscal-capacity",
-      "publishedAt": "2026-12-30T09:02:45+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T10:35:17.971798+00:00"
-    },
-    {
-      "id": "0bbc54a20fd8c1a3",
-      "title": "Garuda Indonesia to get six additional aircraft in first half of 2027",
-      "url": "https://en.antaranews.com/news/452018/garuda-indonesia-to-get-six-additional-aircraft-in-first-half-of-2027",
-      "publishedAt": "2026-12-30T08:48:55+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T10:35:17.971798+00:00"
-    },
-    {
-      "id": "69535ac159f0e18c",
-      "title": "Downstreaming key to 6 pct growth in 2027: President's advisor",
-      "url": "https://en.antaranews.com/news/451994/downstreaming-key-to-6-pct-growth-in-2027-presidents-advisor",
-      "publishedAt": "2026-12-30T06:57:49+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T10:35:17.971798+00:00"
-    },
-    {
-      "id": "77f392da9db4a1cf",
-      "title": "Vice president urges SOE chiefs to speed investment realization",
-      "url": "https://en.antaranews.com/news/451973/vice-president-urges-soe-chiefs-to-speed-investment-realization",
-      "publishedAt": "2026-12-30T03:02:56+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T10:35:17.971798+00:00"
-    },
-    {
-      "id": "eb9a6a6b7b2295b8",
-      "title": "LRT Jakarta ridership rises 58 percent in 2026",
-      "url": "https://en.antaranews.com/news/451967/lrt-jakarta-ridership-rises-58-percent-in-2026",
-      "publishedAt": "2026-12-30T02:51:21+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T02:58:27.324105+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2027-01-01T07:44:31.260366+00:00",
+      "checkedAt": "2027-01-01T16:08:44.732051+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2027-01-01T07:44:31.260366+00:00",
+      "checkedAt": "2027-01-01T16:08:44.732051+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
