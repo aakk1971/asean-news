@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T00:49:13.800091+00:00",
-  "lastSuccessfulAt": "2027-01-01T00:49:13.800091+00:00",
+  "checkedAt": "2027-01-01T07:44:31.260366+00:00",
+  "lastSuccessfulAt": "2027-01-01T07:44:31.260366+00:00",
   "status": "partial",
   "items": [
+    {
+      "id": "dc8d177f5b32c045",
+      "title": "Indonesia eyes garlic self-sufficiency as 2026 output hits 30,350 tons",
+      "url": "https://en.antaranews.com/news/452311/indonesia-eyes-garlic-self-sufficiency-as-2026-output-hits-30350-tons",
+      "publishedAt": "2027-01-01T07:18:37+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T07:44:31.260366+00:00"
+    },
+    {
+      "id": "1a6e63f84ac83dad",
+      "title": "Soekarno-Hatta serves 2.27 million passengers over yaer-end period",
+      "url": "https://en.antaranews.com/news/452307/soekarno-hatta-serves-227-million-passengers-over-yaer-end-period",
+      "publishedAt": "2027-01-01T07:06:22+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T07:44:31.260366+00:00"
+    },
+    {
+      "id": "87d5ef8c07a6fc07",
+      "title": "Regional economic activity drives 2026 national growth: BPS",
+      "url": "https://en.antaranews.com/news/452299/regional-economic-activity-drives-2026-national-growth-bps",
+      "publishedAt": "2027-01-01T06:53:18+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T07:44:31.260366+00:00"
+    },
+    {
+      "id": "38cc21302ac4bde6",
+      "title": "RI distributes 86,023 farm machines in 2026 modernization push",
+      "url": "https://en.antaranews.com/news/452291/ri-distributes-86023-farm-machines-in-2026-modernization-push",
+      "publishedAt": "2027-01-01T06:23:08+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-01T07:44:31.260366+00:00"
+    },
     {
       "id": "de6555e68ed8cae8",
       "title": "Indonesia prepares new economic policies for January 1 rollout",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-30T02:58:27.324105+00:00"
-    },
-    {
-      "id": "3bc6178cfb73aa02",
-      "title": "Jakpro targets 2027 start for Jakarta LRT extension",
-      "url": "https://en.antaranews.com/news/451955/jakpro-targets-2027-start-for-jakarta-lrt-extension",
-      "publishedAt": "2026-12-30T02:29:29+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T02:58:27.324105+00:00"
-    },
-    {
-      "id": "ceee4bfaed2ed609",
-      "title": "Ministry pushes halal assurance to boost industrial products' value",
-      "url": "https://en.antaranews.com/news/451940/ministry-pushes-halal-assurance-to-boost-industrial-products-value",
-      "publishedAt": "2026-12-29T16:08:43+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "989975454556bad2",
-      "title": "Govt provides Rp9.89 bln for salt business development in East Aceh",
-      "url": "https://en.antaranews.com/news/451937/govt-provides-rp989-bln-for-salt-business-development-in-east-aceh",
-      "publishedAt": "2026-12-29T14:59:27+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
-    },
-    {
-      "id": "1c5b4778feb20d9c",
-      "title": "Govt plans to use Papua's sago for E20 biofuel production",
-      "url": "https://en.antaranews.com/news/451916/govt-plans-to-use-papuas-sago-for-e20-biofuel-production",
-      "publishedAt": "2026-12-29T12:29:21+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-29T16:38:39.888664+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2027-01-01T00:49:13.800091+00:00",
+      "checkedAt": "2027-01-01T07:44:31.260366+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,7 +380,7 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2027-01-01T00:49:13.800091+00:00",
+      "checkedAt": "2027-01-01T07:44:31.260366+00:00",
       "ok": false,
       "error": "ParseError: no element found: line 1, column 0"
     }
