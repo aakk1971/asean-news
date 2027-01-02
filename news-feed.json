@@ -1,9 +1,57 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02T02:47:16.848631+00:00",
-  "lastSuccessfulAt": "2027-01-02T02:47:16.848631+00:00",
-  "status": "partial",
+  "checkedAt": "2027-01-02T09:40:40.465979+00:00",
+  "lastSuccessfulAt": "2027-01-02T09:40:40.465979+00:00",
+  "status": "ok",
   "items": [
+    {
+      "id": "1a9c0bae6cb376e9",
+      "title": "Waskita boosts toll-road repairs after ombudsman's findings",
+      "url": "https://en.antaranews.com/news/452467/waskita-boosts-toll-road-repairs-after-ombudsmans-findings",
+      "publishedAt": "2027-01-02T08:18:37+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T09:40:40.465979+00:00"
+    },
+    {
+      "id": "1b80789c6c9d299f",
+      "title": "Highland Papua pushes forest reforestation in eight districts",
+      "url": "https://en.antaranews.com/news/452443/highland-papua-pushes-forest-reforestation-in-eight-districts",
+      "publishedAt": "2027-01-02T07:30:01+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T09:40:40.465979+00:00"
+    },
+    {
+      "id": "4e9365f764242091",
+      "title": "JICT container throughput rises 6.3 pct to 2.33 million TEUs",
+      "url": "https://en.antaranews.com/news/452415/jict-container-throughput-rises-63-pct-to-233-million-teus",
+      "publishedAt": "2027-01-02T05:06:41+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T09:40:40.465979+00:00"
+    },
+    {
+      "id": "bea5a4ae7de3df66",
+      "title": "Bali airport records 6,211 aircraft movements during holidays",
+      "url": "https://en.antaranews.com/news/452383/bali-airport-records-6211-aircraft-movements-during-holidays",
+      "publishedAt": "2027-01-02T02:25:06+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T09:40:40.465979+00:00"
+    },
     {
       "id": "768b533b49fd16e7",
       "title": "Indonesia-Romania trade surges 152 percent to US$647.3 million in 2026",
@@ -315,54 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "72463f74cc4a9251",
-      "title": "Indonesia's OJK pushes capital market reforms to boost trust",
-      "url": "https://en.antaranews.com/news/452042/indonesias-ojk-pushes-capital-market-reforms-to-boost-trust",
-      "publishedAt": "2026-12-30T11:53:33+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "9cdb17067400fe1a",
-      "title": "IDX to prioritize transparency, governance in 2027",
-      "url": "https://en.antaranews.com/news/452039/idx-to-prioritize-transparency-governance-in-2027",
-      "publishedAt": "2026-12-30T11:41:31+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "905e99b6af87e685",
-      "title": "Indonesia ramps up policy coordination after rupiah hits record low",
-      "url": "https://en.antaranews.com/news/452033/indonesia-ramps-up-policy-coordination-after-rupiah-hits-record-low",
-      "publishedAt": "2026-12-30T11:02:08+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "a12ad02fb85ef2f8",
-      "title": "OJK fines 1,110 parties Rp2.63 trillion over capital market violations",
-      "url": "https://en.antaranews.com/news/452030/ojk-fines-1110-parties-rp263-trillion-over-capital-market-violations",
-      "publishedAt": "2026-12-30T10:54:30+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2027-01-02T02:47:16.848631+00:00",
+      "checkedAt": "2027-01-02T09:40:40.465979+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2027-01-02T02:47:16.848631+00:00",
-      "ok": false,
-      "error": "ParseError: no element found: line 1, column 0"
+      "checkedAt": "2027-01-02T09:40:40.465979+00:00",
+      "ok": true,
+      "itemsFound": 0
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
