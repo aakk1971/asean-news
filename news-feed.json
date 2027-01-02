@@ -1,9 +1,69 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02T09:40:40.465979+00:00",
-  "lastSuccessfulAt": "2027-01-02T09:40:40.465979+00:00",
-  "status": "ok",
+  "checkedAt": "2027-01-02T16:40:06.516754+00:00",
+  "lastSuccessfulAt": "2027-01-02T16:40:06.516754+00:00",
+  "status": "partial",
   "items": [
+    {
+      "id": "9ed92679b6d863e0",
+      "title": "Public transport carries 18.1 mln passengers over Christmas, New Year",
+      "url": "https://en.antaranews.com/news/452515/public-transport-carries-181-mln-passengers-over-christmas-new-year",
+      "publishedAt": "2027-01-02T14:01:47+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T16:40:06.516754+00:00"
+    },
+    {
+      "id": "344e553df47a3fda",
+      "title": "How subsidized home loans could help Indonesia's middle class",
+      "url": "https://en.antaranews.com/news/452507/how-subsidized-home-loans-could-help-indonesias-middle-class",
+      "publishedAt": "2027-01-02T12:30:22+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T16:40:06.516754+00:00"
+    },
+    {
+      "id": "b6ab983ad888c860",
+      "title": "Bulog strengthens rice management to maintain public trust",
+      "url": "https://en.antaranews.com/news/452499/bulog-strengthens-rice-management-to-maintain-public-trust",
+      "publishedAt": "2027-01-02T12:08:55+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T16:40:06.516754+00:00"
+    },
+    {
+      "id": "3074200593e22bd8",
+      "title": "RI Govt aligns fertilizer redemption with 2027 planting season",
+      "url": "https://en.antaranews.com/news/452495/ri-govt-aligns-fertilizer-redemption-with-2027-planting-season",
+      "publishedAt": "2027-01-02T12:02:18+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T16:40:06.516754+00:00"
+    },
+    {
+      "id": "d0271651493a28eb",
+      "title": "Tourism Ministry welcomes first 2027 tourists at three gateways",
+      "url": "https://en.antaranews.com/news/452483/tourism-ministry-welcomes-first-2027-tourists-at-three-gateways",
+      "publishedAt": "2027-01-02T09:41:39+00:00",
+      "sourceId": "antara-business",
+      "sourceName": "ANTARA Business & Investment",
+      "country": "Indonesia",
+      "language": "en",
+      "status": "source-headline",
+      "firstSeenAt": "2027-01-02T16:40:06.516754+00:00"
+    },
     {
       "id": "1a9c0bae6cb376e9",
       "title": "Waskita boosts toll-road repairs after ombudsman's findings",
@@ -303,66 +363,6 @@
       "language": "en",
       "status": "source-headline",
       "firstSeenAt": "2026-12-31T03:51:38.108223+00:00"
-    },
-    {
-      "id": "5745e5debd9618e5",
-      "title": "Papua's sago industry to put local SMEs at the center: official",
-      "url": "https://en.antaranews.com/news/452078/papuas-sago-industry-to-put-local-smes-at-the-center-official",
-      "publishedAt": "2026-12-30T15:16:19+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "b3138f4fb793c3dc",
-      "title": "Govt boosts data center ecosystem to drive 8 pct growth target",
-      "url": "https://en.antaranews.com/news/452072/govt-boosts-data-center-ecosystem-to-drive-8-pct-growth-target",
-      "publishedAt": "2026-12-30T14:46:44+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "ad9ec0e2a630d280",
-      "title": "Indonesia ready to implement Indonesia-EU CEPA on Jan 1: Official",
-      "url": "https://en.antaranews.com/news/452069/indonesia-ready-to-implement-indonesia-eu-cepa-on-jan-1-official",
-      "publishedAt": "2026-12-30T14:40:50+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "9265b5c4e7349365",
-      "title": "Indonesia sees 2026 energy subsidies doubling budget to Rp900T",
-      "url": "https://en.antaranews.com/news/452057/indonesia-sees-2026-energy-subsidies-doubling-budget-to-rp900t",
-      "publishedAt": "2026-12-30T13:44:46+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
-    },
-    {
-      "id": "b0ac9661a26b824c",
-      "title": "Govt moves to shield 5 million jobs via U.S. tariff cap deal",
-      "url": "https://en.antaranews.com/news/452051/govt-moves-to-shield-5-million-jobs-via-us-tariff-cap-deal",
-      "publishedAt": "2026-12-30T12:53:14+00:00",
-      "sourceId": "antara-business",
-      "sourceName": "ANTARA Business & Investment",
-      "country": "Indonesia",
-      "language": "en",
-      "status": "source-headline",
-      "firstSeenAt": "2026-12-30T18:01:19.860454+00:00"
     }
   ],
   "sources": [
@@ -371,7 +371,7 @@
       "name": "ANTARA Business & Investment",
       "country": "Indonesia",
       "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "checkedAt": "2027-01-02T09:40:40.465979+00:00",
+      "checkedAt": "2027-01-02T16:40:06.516754+00:00",
       "ok": true,
       "itemsFound": 30
     },
@@ -380,9 +380,9 @@
       "name": "Singapore Food Agency",
       "country": "Singapore",
       "url": "https://www.sfa.gov.sg/rss/newsroom",
-      "checkedAt": "2027-01-02T09:40:40.465979+00:00",
-      "ok": true,
-      "itemsFound": 0
+      "checkedAt": "2027-01-02T16:40:06.516754+00:00",
+      "ok": false,
+      "error": "ParseError: no element found: line 1, column 0"
     }
   ],
   "coverageNote": "Initial live coverage: selected Indonesian business news and Singapore food-sector announcements. Other ASEAN countries are not yet connected to live feeds."
